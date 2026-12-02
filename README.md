@@ -4,7 +4,7 @@ Startup, SaaS and AI tool directories, tested by actually submitting to them.
 
 We submit our own small web tools to directories every day and then go back to check what actually happened. This list is what we found: which directories really list you for free, which want a badge or money first, and which links turn out to be dofollow once the listing is live.
 
-**362 directories · 1,815 submission attempts · 110 listings found live · updated 2026-12-02.** Refreshed weekly.
+**362 directories · 1,816 submission attempts · 110 listings found live · updated 2026-12-02.** Refreshed weekly.
 
 Every number here comes from our own attempts. A directory is only listed if we submitted to it, or at least opened its submit page and read the terms (those show **Tested 0**). We don't copy DR or traffic numbers from other lists. The one exception is the **Authority** column, a 0–100 domain score from DataForSEO, so you can tell a big directory from a tiny one.
 
@@ -60,7 +60,7 @@ We got a listing (usually from the directory's email), but our crawler hasn't ch
 
 | Directory | Authority | Free? | Tested | Listed | Checked |
 |---|---|---|---|---|---|
-| [brownbook.net](https://www.brownbook.net/add-business) | 67 | yes | 18 | 2 | 2026-12-01 |
+| [brownbook.net](https://www.brownbook.net/add-business) | 67 | yes | 18 | 2 | 2026-12-02 |
 | [viesearch.com](https://viesearch.com/submit) | 64 | yes | 23 | 6 | 2026-11-30 |
 | [Website Launches](https://websitelaunches.com/launches/today/) | 59 | yes | 2 | 1 | 2026-11-23 |
 | [Index](https://index.dodopayments.com/submit) | 51 | yes | 16 | 1 | 2026-11-16 |
@@ -80,7 +80,7 @@ The form went through and the directory said thanks. We haven't found the listin
 | [Launch Igniter](https://launchigniter.com/submit) | 78 | yes | 5 | 0 | 2026-10-16 |
 | [spotsaas.com](https://spotsaas.com/) | 72 | yes | 1 | 0 | 2026-11-03 |
 | [Uneed.best](https://www.uneed.best/submit-a-tool) | 71 | yes | 8 | 0 | 2026-11-20 |
-| [fileinfo.com](https://fileinfo.com/contact) | 65 | yes | 4 | 0 | 2026-12-01 |
+| [fileinfo.com](https://fileinfo.com/contact) | 65 | yes | 5 | 0 | 2026-12-02 |
 | [Alternative Me](https://alternative.me/how-to/submit-software/) | 64 | yes | 18 | 0 | 2026-12-01 |
 | [Toolradar](https://toolradar.com/login) | 64 | yes | 12 | 0 | 2026-11-30 |
 | [trylaunch.ai](https://trylaunch.ai/auth) | 64 | yes | 19 | 0 | 2026-12-01 |

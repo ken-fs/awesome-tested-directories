@@ -382,14 +382,14 @@
    "login_required": true,
    "captcha": true,
    "submissions_tested": 18,
-   "submissions_accepted": 13,
+   "submissions_accepted": 12,
    "listings_verified": 2,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 0.13,
    "days_to_listing_max": 7,
    "link_network": false,
-   "last_checked": "2026-12-01"
+   "last_checked": "2026-12-02"
   },
   {
    "domain": "viesearch.com",
@@ -664,15 +664,15 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": true,
-   "submissions_tested": 4,
-   "submissions_accepted": 4,
+   "submissions_tested": 5,
+   "submissions_accepted": 5,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-01"
+   "last_checked": "2026-12-02"
   },
   {
    "domain": "alternative.me",
