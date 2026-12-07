@@ -4,71 +4,81 @@ Startup, SaaS and AI tool directories, tested by actually submitting to them.
 
 We submit our own small web tools to directories every day and then go back to check what actually happened. This list is what we found: which directories really list you for free, which want a badge or money first, and which links turn out to be dofollow once the listing is live.
 
-**417 directories · 1,863 submission attempts · 110 listings found live · updated 2026-12-02.** Refreshed weekly.
+**444 directories · 2,037 submission attempts · 158 listings found live · updated 2026-12-07.** Refreshed weekly.
 
 Every number here comes from our own attempts. A directory is only listed if we submitted to it, or at least opened its submit page and read the terms (those show **Tested 0**). We don't copy DR or traffic numbers from other lists. The one exception is the **Authority** column, a 0–100 domain score from DataForSEO, so you can tell a big directory from a tiny one.
 
 | Result | Count |
 |---|---|
-| Listed, dofollow link verified | 10 |
-| Listed, nofollow | 7 |
-| Listed (link type not checked yet) | 9 |
+| Listed, dofollow link verified | 13 |
+| Listed, nofollow | 10 |
+| Listed (link type not checked yet) | 13 |
 | Submission accepted, listing not seen yet | 79 |
-| Free only if you add their badge / backlink | 89 |
-| Paid only | 114 |
-| Accepted several times, never seen a listing | 24 |
-| Tried, couldn't get through | 76 |
+| Free only if you add their badge / backlink | 92 |
+| Paid only | 122 |
+| Accepted several times, never seen a listing | 22 |
+| Tried, couldn't get through | 84 |
 | Site down | 1 |
 | Skipped: part of a link-selling network | 8 |
 
 Columns: **Tested** = how many different products we submitted · **Listed** = how many of those we later found live on the directory · **Free?** = free submission without a badge (`badge` = only free if you link back).
 
-## Listed, dofollow link verified (10)
+## Listed, dofollow link verified (13)
 
 We found our listing live and the link had no `nofollow`. These are the ones worth your time first.
 
 | Directory | Authority | Free? | Tested | Listed | Dofollow / nofollow seen | Checked |
 |---|---|---|---|---|---|---|
-| [trafficdirectory.org](https://trafficdirectory.org/submit.php) | 73 | yes | 10 | 5 | 5 / 0 | 2026-12-01 |
+| [trafficdirectory.org](https://trafficdirectory.org/submit.php) | 73 | yes | 12 | 5 | 5 / 0 | 2026-12-06 |
+| [PeerPush](https://peerpush.com/submit) | 70 | yes | 14 | 3 | 3 / 0 | 2026-12-07 |
+| [PeerPush](https://peerpush.net/) | 66 | yes | 10 | 3 | 3 / 0 | 2026-12-07 |
 | [HuntifyAI](https://huntifyai.com/submit) | 51 | yes | 2 | 1 | 1 / 0 | 2026-11-30 |
-| [agentlocker.ai](https://agentlocker.ai/submit-your-tool) | 48 | yes | 6 | 3 | 3 / 0 | 2026-12-01 |
-| [SideProjects.net](https://sideprojects.net/login) | 47 | yes | 15 | 3 | 3 / 0 | 2026-12-02 |
-| [skipthecad.com](https://skipthecad.com/submit/) | 45 | yes | 4 | 1 | 1 / 0 | 2026-11-27 |
-| [AINave](https://ainave.com/submit/products) | 36 | yes | 1 | 1 | 1 / 0 | 2026-11-30 |
-| [Yizhan](https://yizhan.club/en/submit) | 30 | yes | 9 | 2 | 2 / 0 | 2026-11-30 |
-| [memeroute.tools](https://memeroute.tools/) | – | yes | 2 | 1 | 1 / 0 | 2026-11-27 |
+| [ask-directory.com](https://ask-directory.com/submit.php) | 49 | yes | 14 | 13 | 12 / 0 | 2026-12-07 |
+| [agentlocker.ai](https://agentlocker.ai/submit-your-tool) | 48 | yes | 8 | 7 | 6 / 0 | 2026-12-07 |
+| [SideProjects.net](https://sideprojects.net/login) | 47 | yes | 18 | 3 | 3 / 0 | 2026-12-06 |
+| [skipthecad.com](https://skipthecad.com/submit/) | 45 | yes | 4 | 1 | 1 / 0 | 2026-12-07 |
+| [AINave](https://ainave.com/submit/products) | 36 | yes | 2 | 2 | 1 / 1 | 2026-12-07 |
+| [Yizhan](https://yizhan.club/en/submit) | 30 | yes | 9 | 7 | 7 / 0 | 2026-12-07 |
+| [memeroute.tools](https://memeroute.tools/) | – | yes | 2 | 1 | 1 / 0 | 2026-12-07 |
 | [saasearch.io](https://saasearch.io/) | – | yes | 3 | 1 | 1 / 0 | 2026-11-27 |
 | [SaaSHub](https://www.saashub.com/submit) | – | yes | 4 | 2 | 1 / 0 | 2026-11-25 |
 
-## Listed, nofollow (7)
+## Listed, nofollow (10)
 
 Listings go live, but the link is `nofollow` (or `ugc` / `sponsored`). Still fine for being found, just not for link equity.
 
 | Directory | Authority | Free? | Tested | Listed | Checked |
 |---|---|---|---|---|---|
 | [tinyshelf.co](https://tinyshelf.co/) | 74 | yes | 20 | 19 | 2026-11-30 |
-| [Navs Site](https://navs.site/submit) | 57 | yes | 4 | 3 | 2026-11-30 |
-| [whattheai.tech](https://whattheai.tech/login) | 53 | yes | 9 | 2 | 2026-11-30 |
+| [Navs Site](https://navs.site/submit) | 57 | yes | 6 | 6 | 2026-12-07 |
+| [whattheai.tech](https://whattheai.tech/login) | 53 | yes | 9 | 4 | 2026-12-07 |
 | [RankInPublic](https://rankinpublic.xyz/auth) | 52 | yes | 13 | 2 | 2026-11-30 |
-| [listedstartups.com](https://listedstartups.com/submit) | 49 | yes | 18 | 15 | 2026-11-29 |
-| [submithunt.com](https://www.submithunt.com/submit) | 48 | yes | 18 | 1 | 2026-11-30 |
+| [listedstartups.com](https://listedstartups.com/submit) | 49 | yes | 18 | 15 | 2026-12-05 |
+| [aicoming.net](https://aicoming.net/posts) | 48 | yes | 1 | 1 | 2026-12-07 |
+| [submithunt.com](https://www.submithunt.com/submit) | 48 | yes | 18 | 2 | 2026-12-07 |
+| [HUNT0](https://hunt0.com/submit) | 47 | yes | 11 | 3 | 2026-12-07 |
 | [AIGC](https://aigclist.com/submit) | 43 | yes | 5 | 1 | 2026-11-29 |
+| [thetooldirectory.com](https://thetooldirectory.com/submit-a-tool/) | 23 | yes | 1 | 1 | 2026-12-07 |
 
-## Listed (link type not checked yet) (9)
+## Listed (link type not checked yet) (13)
 
 We got a listing (usually from the directory's email), but our crawler hasn't checked the link type yet.
 
 | Directory | Authority | Free? | Tested | Listed | Checked |
 |---|---|---|---|---|---|
-| [brownbook.net](https://www.brownbook.net/add-business) | 67 | yes | 18 | 2 | 2026-12-02 |
-| [viesearch.com](https://viesearch.com/submit) | 64 | yes | 23 | 6 | 2026-11-30 |
+| [glama.ai](https://glama.ai/) | 74 | yes | 2 | 2 | 2026-12-03 |
+| [brownbook.net](https://www.brownbook.net/add-business) | 67 | yes | 19 | 2 | 2026-12-06 |
+| [trylaunch.ai](https://trylaunch.ai/auth) | 64 | yes | 20 | 1 | 2026-12-03 |
+| [viesearch.com](https://viesearch.com/submit) | 64 | yes | 23 | 7 | 2026-12-03 |
 | [Website Launches](https://websitelaunches.com/launches/today/) | 59 | yes | 2 | 1 | 2026-11-23 |
 | [Index](https://index.dodopayments.com/submit) | 51 | yes | 16 | 1 | 2026-11-16 |
 | [aijustworks.com](https://aijustworks.com/submit.php) | 47 | yes | 5 | 2 | 2026-11-19 |
-| [jayde.com](https://www.jayde.com/submit.html) | 46 | yes | 21 | 13 | 2026-11-30 |
-| [AppRater](https://apprater.net/) | 41 | yes | 20 | 2 | 2026-12-01 |
+| [jayde.com](https://www.jayde.com/submit.html) | 46 | yes | 23 | 13 | 2026-12-06 |
+| [AppRater](https://apprater.net/) | 41 | yes | 22 | 2 | 2026-12-06 |
 | [The Hack Stack](https://thehackstack.com/login) | 35 | yes | 18 | 15 | 2026-11-30 |
-| [aifinderguru.com](https://aifinderguru.com/accounts/login/) | 31 | yes | 5 | 5 | 2026-12-02 |
+| [nologin.tools](https://nologin.tools/submit) | 33 | yes | 22 | 1 | 2026-12-06 |
+| [aifinderguru.com](https://aifinderguru.com/accounts/login/) | 31 | yes | 10 | 6 | 2026-12-07 |
+| [mcpservers.org](https://mcpservers.org/) | – | yes | 2 | 2 | 2026-12-03 |
 
 ## Submission accepted, listing not seen yet (79)
 
@@ -80,83 +90,83 @@ The form went through and the directory said thanks. We haven't found the listin
 | [Launch Igniter](https://launchigniter.com/submit) | 78 | yes | 5 | 0 | 2026-10-16 |
 | [spotsaas.com](https://spotsaas.com/) | 72 | yes | 1 | 0 | 2026-11-03 |
 | [Uneed.best](https://www.uneed.best/submit-a-tool) | 71 | yes | 8 | 0 | 2026-11-20 |
-| [fileinfo.com](https://fileinfo.com/contact) | 65 | yes | 5 | 0 | 2026-12-02 |
+| [fileinfo.com](https://fileinfo.com/contact) | 65 | yes | 5 | 0 | 2026-12-06 |
 | [Alternative Me](https://alternative.me/how-to/submit-software/) | 64 | yes | 18 | 0 | 2026-12-01 |
-| [Toolradar](https://toolradar.com/login) | 64 | yes | 12 | 0 | 2026-11-30 |
-| [trylaunch.ai](https://trylaunch.ai/auth) | 64 | yes | 19 | 0 | 2026-12-01 |
-| [Next Big Product](https://nextbigproduct.com/list-fast) | 63 | yes | 18 | 0 | 2026-11-30 |
+| [Toolradar](https://toolradar.com/login) | 64 | yes | 13 | 0 | 2026-12-06 |
+| [Next Big Product](https://nextbigproduct.com/list-fast) | 63 | yes | 20 | 0 | 2026-12-06 |
 | [Startup Buffer](https://startupbuffer.com/) | 63 | yes | 2 | 0 | 2026-11-23 |
 | [T Tiny Startups](https://www.tinystartups.com/submit) | 63 | yes | 4 | 0 | 2026-11-20 |
-| [Exact Seek](https://exactseek.com/) | 61 | yes | 5 | 0 | 2026-12-02 |
+| [Exact Seek](https://exactseek.com/) | 61 | yes | 10 | 0 | 2026-12-06 |
+| [best-ai.org](https://best-ai.org/submit-tool) | 60 | yes | 1 | 0 | 2026-12-05 |
 | [productwatch.io](https://productwatch.io/newsletters) | 60 | yes | 5 | 0 | 2026-11-28 |
-| [Nextpedia](https://nextpedia.io/submit-tool/) | 56 | yes | 4 | 0 | 2026-11-27 |
-| [Marketing Internet Directory](https://www.marketinginternetdirectory.com/submit.php) | 55 | yes | 16 | 0 | 2026-12-01 |
-| [aitoolsdirectory.com](https://aitoolsdirectory.com/submit-tool) | 53 | yes | 1 | 0 | 2026-12-01 |
+| [seekais.com](https://seekais.com/zh/submit) | 59 | yes | 1 | 0 | 2026-12-05 |
+| [Nextpedia](https://nextpedia.io/submit-tool/) | 56 | yes | 12 | 0 | 2026-12-06 |
+| [Libhunt](https://libhunt.com/) | 55 | yes | 1 | 0 | 2026-12-06 |
+| [Marketing Internet Directory](https://www.marketinginternetdirectory.com/submit.php) | 55 | yes | 17 | 0 | 2026-12-03 |
+| [aitoolsdirectory.com](https://aitoolsdirectory.com/submit-tool) | 53 | yes | 2 | 0 | 2026-12-03 |
 | [BuiltByIndies](https://builtbyindies.com/login) | 51 | yes | 11 | 0 | 2026-12-01 |
-| [Future Tools](https://futuretools.io/submit-a-tool) | 51 | yes | 9 | 0 | 2026-12-02 |
-| [Launching next](https://www.launchingnext.com/submit/) | 51 | yes | 19 | 0 | 2026-11-29 |
+| [Future Tools](https://futuretools.io/submit-a-tool) | 51 | yes | 10 | 0 | 2026-12-06 |
+| [Launching next](https://www.launchingnext.com/submit/) | 51 | yes | 20 | 0 | 2026-12-05 |
 | [llms.txt directory](https://llmstxt.site/submit) | 51 | yes | 19 | 0 | 2026-11-24 |
-| [SoMuch](https://somuch.com/submit-links/) | 51 | yes | 23 | 0 | 2026-11-30 |
+| [SoMuch](https://somuch.com/submit-links/) | 51 | yes | 24 | 0 | 2026-12-06 |
 | [meetnewai.com](https://meetnewai.com/) | 50 | yes | 7 | 0 | 2026-12-01 |
-| [ask-directory.com](https://ask-directory.com/submit.php) | 49 | yes | 3 | 0 | 2026-12-01 |
-| [bai.tools](https://bai.tools/submit-ai-tools) | 49 | yes | 9 | 0 | 2026-11-24 |
-| [Cipinet](https://www.cipinet.com/submit.php) | 49 | yes | 21 | 0 | 2026-11-30 |
-| [detectortools.ai](https://detectortools.ai/submit-tool/) | 49 | yes | 8 | 0 | 2026-12-02 |
-| [foundr.ai](https://foundr.ai/auth/login) | 49 | yes | 10 | 0 | 2026-11-28 |
-| [Pitchwall](https://pitchwall.co/submit) | 49 | yes | 17 | 0 | 2026-11-30 |
+| [bai.tools](https://bai.tools/submit-ai-tools) | 49 | yes | 10 | 0 | 2026-12-05 |
+| [Cipinet](https://www.cipinet.com/submit.php) | 49 | yes | 23 | 0 | 2026-12-06 |
+| [detectortools.ai](https://detectortools.ai/submit-tool/) | 49 | yes | 8 | 0 | 2026-12-04 |
+| [foundr.ai](https://foundr.ai/auth/login) | 49 | yes | 10 | 0 | 2026-12-06 |
+| [Pitchwall](https://pitchwall.co/submit) | 49 | yes | 18 | 0 | 2026-12-04 |
 | [Startup Europe](https://startupeurope.net/users/join.php) | 49 | yes | 12 | 0 | 2026-11-19 |
-| [aitoolsup.com](https://aitoolsup.com/submit-tool/) | 48 | yes | 9 | 0 | 2026-12-02 |
-| [allaboutai.com](https://allaboutai.com/submit/) | 48 | yes | 9 | 0 | 2026-11-30 |
-| [BestAITools.com](https://www.bestaitools.com/tool-suggestion-form/) | 48 | yes | 9 | 0 | 2026-12-02 |
+| [aitoolsup.com](https://aitoolsup.com/submit-tool/) | 48 | yes | 10 | 0 | 2026-12-03 |
+| [allaboutai.com](https://allaboutai.com/submit/) | 48 | yes | 10 | 0 | 2026-12-04 |
+| [BestAITools.com](https://www.bestaitools.com/tool-suggestion-form/) | 48 | yes | 10 | 0 | 2026-12-05 |
 | [listoffreeware.com](https://listoffreeware.com/submit-new-freeware/) | 48 | yes | 2 | 0 | 2026-11-23 |
-| [Sidebar.io](https://sidebar.io/submit) | 48 | yes | 7 | 0 | 2026-11-30 |
+| [Sidebar.io](https://sidebar.io/submit) | 48 | yes | 12 | 0 | 2026-12-06 |
 | [Startup Stash](https://startupstash.com/get-listed/) | 48 | yes | 18 | 0 | 2026-11-30 |
-| [llms.txt directory](https://directory.llmstxt.cloud/submit) | 47 | yes | 5 | 0 | 2026-12-01 |
-| [HUNT0](https://hunt0.com/submit) | 47 | yes | 11 | 0 | 2026-11-25 |
-| [llmstxthub.com](https://llmstxthub.com/login) | 47 | yes | 4 | 0 | 2026-12-02 |
-| [thatsmy.ai](https://thatsmy.ai/submit-tool) | 47 | yes | 9 | 0 | 2026-12-02 |
-| [FeaturedTool.com](https://featuredtool.com/auth/login) | 46 | yes | 18 | 0 | 2026-12-01 |
+| [llms.txt directory](https://directory.llmstxt.cloud/submit) | 47 | yes | 18 | 0 | 2026-12-04 |
+| [llmstxthub.com](https://llmstxthub.com/login) | 47 | yes | 5 | 0 | 2026-12-06 |
+| [thatsmy.ai](https://thatsmy.ai/submit-tool) | 47 | yes | 10 | 0 | 2026-12-06 |
+| [FeaturedTool.com](https://featuredtool.com/auth/login) | 46 | yes | 18 | 0 | 2026-12-06 |
 | [Welcome.AI](https://www.welcome.ai/submit) | 45 | yes | 9 | 0 | 2026-12-02 |
 | [Dirs.cc](https://dirs.cc/auth/login) | 44 | yes | 18 | 0 | 2026-11-29 |
-| [a1.gallery](https://www.a1.gallery/submit) | 42 | yes | 21 | 0 | 2026-11-29 |
-| [guideofaitool.com](https://www.guideofaitool.com/submit-ai-tool) | 42 | yes | 9 | 0 | 2026-11-29 |
-| [huntscreens.com](https://huntscreens.com/submit) | 42 | yes | 18 | 0 | 2026-11-28 |
+| [a1.gallery](https://www.a1.gallery/submit) | 42 | yes | 22 | 0 | 2026-12-05 |
+| [guideofaitool.com](https://www.guideofaitool.com/submit-ai-tool) | 42 | yes | 9 | 0 | 2026-12-06 |
+| [huntscreens.com](https://huntscreens.com/submit) | 42 | yes | 19 | 0 | 2026-12-03 |
 | [theainavigator.com/list-of-ai-tools](https://www.theainavigator.com/submit-an-ai-tool) | 42 | yes | 9 | 0 | 2026-12-01 |
-| [thejoai.com](https://thejoai.com/accounts/login/) | 42 | yes | 8 | 0 | 2026-12-02 |
+| [thejoai.com](https://thejoai.com/accounts/login/) | 42 | yes | 10 | 0 | 2026-12-07 |
 | [Beta Page](https://betapage.co/) | 41 | yes | 1 | 0 | 2026-11-24 |
-| [listedai.co](https://www.listedai.co/submit) | 41 | yes | 9 | 0 | 2026-11-30 |
-| [saasboilerplates.com](https://saasboilerplates.com/join/) | 40 | yes | 12 | 0 | 2026-11-29 |
-| [Phygital](https://library.phygital.plus/tool-submission) | 38 | yes | 9 | 0 | 2026-11-29 |
-| [aivalley.ai](https://aivalley.ai/submit-prompts/) | 37 | yes | 8 | 0 | 2026-12-01 |
+| [listedai.co](https://www.listedai.co/submit) | 41 | yes | 10 | 0 | 2026-12-06 |
+| [saasboilerplates.com](https://saasboilerplates.com/join/) | 40 | yes | 13 | 0 | 2026-12-04 |
+| [Phygital](https://library.phygital.plus/tool-submission) | 38 | yes | 10 | 0 | 2026-12-06 |
+| [seekme.ai](https://seekme.ai/) | 38 | yes | 11 | 0 | 2026-12-05 |
+| [aivalley.ai](https://aivalley.ai/submit-prompts/) | 37 | yes | 10 | 0 | 2026-12-06 |
 | [mylink.org.cn](https://mylink.org.cn/submit) | 37 | yes | 21 | 0 | 2026-12-01 |
 | [toolnest.ai](https://toolnest.ai/submit-tool) | 37 | yes | 9 | 0 | 2026-12-02 |
-| [aitoolsclub.com](https://aitoolsclub.com/login) | 36 | yes | 8 | 0 | 2026-12-01 |
-| [ainewshub.org](https://www.ainewshub.org/submit-ai-tool) | 35 | yes | 9 | 0 | 2026-12-02 |
-| [aitools.xyz](https://aitools.xyz/submit-tool) | 35 | yes | 9 | 0 | 2026-12-02 |
+| [aitoolsclub.com](https://aitoolsclub.com/login) | 36 | yes | 9 | 0 | 2026-12-04 |
+| [ainewshub.org](https://www.ainewshub.org/submit-ai-tool) | 35 | yes | 10 | 0 | 2026-12-06 |
+| [aitools.xyz](https://aitools.xyz/submit-tool) | 35 | yes | 10 | 0 | 2026-12-06 |
 | [Faceless Directory](https://faceless.directory/submit) | 35 | yes | 9 | 0 | 2026-12-01 |
-| [toolatlas.io](https://toolatlas.io/submit/new) | 35 | yes | 18 | 0 | 2026-11-29 |
-| [9sites.net](https://www.9sites.net/addurl.php) | 33 | yes | 18 | 0 | 2026-12-02 |
+| [toolatlas.io](https://toolatlas.io/submit/new) | 35 | yes | 19 | 0 | 2026-12-06 |
+| [9sites.net](https://www.9sites.net/addurl.php) | 33 | yes | 18 | 0 | 2026-12-07 |
 | [The Best Catalog of AI Tools, SaaS, Apps](https://aitophub.com/) | 33 | yes | 4 | 0 | 2026-11-17 |
-| [nologin.tools](https://nologin.tools/submit) | 33 | yes | 20 | 0 | 2026-12-01 |
-| [vidu-studio.com](https://vidu-studio.com/submit-a-tool/) | 33 | yes | 5 | 0 | 2026-12-01 |
-| [aioftheday.com](https://aioftheday.com/submit) | 31 | yes | 6 | 0 | 2026-12-02 |
-| [navtools.ai](https://navtools.ai/submit) | 31 | yes | 12 | 0 | 2026-11-30 |
-| [10Words](https://10words.io/) | 30 | yes | 18 | 0 | 2026-12-02 |
-| [tools-ai.online](https://www.tools-ai.online/submit-tool) | 30 | yes | 1 | 0 | 2026-12-01 |
+| [vidu-studio.com](https://vidu-studio.com/submit-a-tool/) | 33 | yes | 8 | 0 | 2026-12-06 |
+| [aioftheday.com](https://aioftheday.com/submit) | 31 | yes | 7 | 0 | 2026-12-07 |
+| [navtools.ai](https://navtools.ai/submit) | 31 | yes | 14 | 0 | 2026-12-06 |
+| [10Words](https://10words.io/) | 30 | yes | 19 | 0 | 2026-12-05 |
+| [tools-ai.online](https://www.tools-ai.online/submit-tool) | 30 | yes | 8 | 0 | 2026-12-05 |
 | [toolscout.ai](https://toolscout.ai/submit) | 29 | yes | 3 | 0 | 2026-11-24 |
 | [yourfirst.app](https://yourfirst.app/sign-in) | 29 | yes | 3 | 0 | 2026-11-29 |
-| [thefreetoolsdirectory.com](https://thefreetoolsdirectory.com/submit) | 26 | yes | 1 | 0 | 2026-11-24 |
-| [thetooldirectory.com](https://thetooldirectory.com/submit-a-tool/) | 23 | yes | 1 | 0 | 2026-11-24 |
+| [thefreetoolsdirectory.com](https://thefreetoolsdirectory.com/submit) | 26 | yes | 3 | 0 | 2026-12-04 |
 | [dantes.io](https://dantes.io/contribute) | 0 | yes | 1 | 0 | 2026-12-02 |
+| [awesome.video](https://awesome.video/) | – | yes | 1 | 0 | 2026-12-06 |
 | [curlie.org](https://curlie.org/) | – | yes | 5 | 0 | 2026-12-01 |
-| [Indie Hackers](https://indiehackers.com/) | – | yes | 3 | 0 | 2026-12-02 |
+| [Indie Hackers](https://indiehackers.com/) | – | yes | 5 | 0 | 2026-12-04 |
 | [mcp.directory](https://mcp.directory/) | – | yes | 2 | 0 | 2026-11-23 |
-| [mcpservers.org](https://mcpservers.org/) | – | yes | 2 | 0 | 2026-11-23 |
 | [Product Hunt](https://producthunt.com/) | – | yes | 2 | 0 | 2026-11-13 |
 | [registry.modelcontextprotocol.io](https://registry.modelcontextprotocol.io/) | – | yes | 2 | 0 | 2026-11-23 |
+| [thatsmay.ai](https://thatsmay.ai/) | – | yes | 4 | 0 | 2026-12-06 |
 | [verysaas.io](https://verysaas.io/) | – | yes | 2 | 0 | 2026-11-21 |
 
-## Free only if you add their badge / backlink (89)
+## Free only if you add their badge / backlink (92)
 
 The free tier only works if you put their badge or a link on your own site. We don't do link swaps, so we skipped these.
 
@@ -176,6 +186,7 @@ The free tier only works if you put their badge or a link on your own site. We d
 | [U ufind.best](https://ufind.best/submit.md) | 68 | badge | 0 | 0 | $0 | 2026-10-11 |
 | [ToolFame](https://toolfame.com/) | 67 | badge | 1 | 0 | $14.9 | 2026-10-11 |
 | [Launch Llama Tools](https://tools.launchllama.co/auth) | 67 | badge | 1 | 0 | $29 | 2026-11-18 |
+| [aimonstr.com](https://aimonstr.com/) | 66 | badge | 2 | 0 | – | 2026-12-03 |
 | [smollaunch.com](https://smollaunch.com/) | 66 | badge | 1 | 0 | $19 | 2026-10-11 |
 | [submitaitools.org](https://submitaitools.org/verify/submit/) | 66 | badge | 1 | 0 | $19 | 2026-11-26 |
 | [Y Yo Directory](https://yo.directory/pricing) | 66 | badge | 1 | 0 | $0 | 2026-10-17 |
@@ -196,6 +207,7 @@ The free tier only works if you put their badge or a link on your own site. We d
 | [Discover the Best AI Tools and Websites](https://pickapps.org/submit) | 60 | badge | 7 | 0 | – | 2026-11-18 |
 | [Postmake](https://postmake.io/submit) | 60 | badge | 1 | 0 | $49 | 2026-10-19 |
 | [postyourstartup.com](https://postyourstartup.com/login) | 60 | badge | 5 | 0 | – | 2026-11-22 |
+| [aigotools.com/en](https://aigotools.com/) | 59 | badge | 2 | 0 | $0 | 2026-12-05 |
 | [allinai.tools](https://allinai.tools/ai-tool-submit) | 59 | badge | 0 | 0 | $49 | 2026-10-11 |
 | [Aidirs](https://aidirs.best/auth/login) | 58 | badge | 1 | 0 | – | 2026-10-28 |
 | [AIDirs](https://aidirs.org/) | 58 | badge | 1 | 0 | – | 2026-11-23 |
@@ -203,6 +215,7 @@ The free tier only works if you put their badge or a link on your own site. We d
 | [FreeAI.run](https://www.freeai.run/submit) | 57 | badge | 1 | 0 | $9.99 | 2026-10-13 |
 | [Launch Your Project](https://launchtory.com/projects/new) | 57 | badge | 1 | 0 | $19.00 | 2026-11-30 |
 | [Dev Pages](https://devpages.io/submit-a-tool) | 56 | badge | 2 | 0 | – | 2026-11-22 |
+| [Place123.net](https://www.place123.net/add) | 56 | badge | 3 | 0 | – | 2026-12-05 |
 | [whatsthebigdata.com](https://whatsthebigdata.com/submit-new-ai-tool/) | 56 | no | 1 | 0 | $100 | 2026-10-17 |
 | [Launch Vault](https://www.launchvault.dev/sign-in) | 55 | badge | 12 | 0 | – | 2026-11-03 |
 | [productwing.com](https://productwing.com/submit) | 55 | badge | 11 | 0 | – | 2026-10-26 |
@@ -248,11 +261,11 @@ The free tier only works if you put their badge or a link on your own site. We d
 | [101aitools.com](https://101aitools.com/) | – | badge | 1 | 0 | – | 2026-10-10 |
 | [aijustbetter.com](https://aijustbetter.com/) | – | badge | 1 | 0 | $4.9 | 2026-10-11 |
 | [launchkiwi.com](https://launchkiwi.com/) | – | badge | 1 | 0 | – | 2026-11-04 |
-| [launchstag.com](https://launchstag.com/) | – | badge | 1 | 0 | – | 2026-11-04 |
+| [launchstag.com](https://launchstag.com/) | – | badge | 2 | 0 | – | 2026-12-06 |
 | [thesaasdir.com](https://thesaasdir.com/) | – | badge | 2 | 0 | – | 2026-10-10 |
 | [tools.cafe](https://tools.cafe/) | – | badge | 1 | 0 | – | 2026-11-04 |
 
-## Paid only (114)
+## Paid only (122)
 
 No free way in. Prices are what we saw at the time.
 
@@ -262,9 +275,11 @@ No free way in. Prices are what we saw at the time.
 | [Boing Boing](https://boingboing.net/2021/07/16/add-10000-new-premium-commercial-ready-fonts-to-your-design-work-for-under-30.html) | 72 | no | 0 | 0 | $10 $20 $29.99 $30 $39 $59 | 2026-11-20 |
 | [GPTDemo.net](https://www.gptdemo.net/gpt/add-tool) | 72 | no | 0 | 0 | $19 | 2026-11-20 |
 | [Toolify](https://toolify.ai/) | 72 | no | 1 | 0 | – | 2026-10-11 |
+| [Crozdesk](https://crozdesk.com/) | 71 | no | 1 | 0 | – | 2026-12-03 |
 | [aitools.inc](https://aitools.inc/submit) | 70 | no | 1 | 0 | $0 $129 | 2026-10-25 |
 | [dessign.net](https://dessign.net/submit-tool/) | 70 | no | 1 | 0 | $69 $129 $399 $799 | 2026-10-17 |
 | [Abi Logic](https://www.abilogic.com/add-url/) | 67 | no | 0 | 0 | $19.95 $24.95 $32.95 | 2026-11-20 |
+| [Finances Online](https://financesonline.com/add-product/) | 67 | no | 3 | 0 | – | 2026-12-05 |
 | [Alive Directory](https://alivedirectory.com/) | 65 | no | 1 | 0 | – | 2026-11-22 |
 | [Css Design Awards](https://cssdesignawards.com/submit) | 65 | no | 0 | 0 | $50 | 2026-11-20 |
 | [CSS Winner](https://www.csswinner.com/submitsite) | 65 | no | 0 | 0 | $15 | 2026-11-20 |
@@ -279,6 +294,7 @@ No free way in. Prices are what we saw at the time.
 | [aiwith.me](https://aiwith.me/submit/) | 60 | no | 1 | 0 | $19 $26 $29 $39 | 2026-10-13 |
 | [bestfreeaiwebsites.com/all-tools](https://bestfreeaiwebsites.com/submit-tool/) | 60 | no | 0 | 0 | $150 | 2026-11-20 |
 | [Startups.fm](https://startups.fm/submit) | 60 | no | 1 | 0 | – | 2026-10-21 |
+| [woy.ai](https://woy.ai/submit) | 60 | no | 1 | 0 | – | 2026-12-05 |
 | [aigregator.com](https://aigregator.com/submit) | 58 | no | 0 | 0 | $9 $49 $69 | 2026-11-29 |
 | [Micro Launch](https://microlaunch.net/) | 58 | no | 1 | 0 | $39 | 2026-10-11 |
 | [Webguru Awards](https://webguruawards.com/site-submit) | 58 | no | 0 | 0 | $10 $29 $59 | 2026-11-20 |
@@ -304,12 +320,14 @@ No free way in. Prices are what we saw at the time.
 | [positioniseverything.net](https://www.positioniseverything.net/submit/) | 52 | no | 1 | 0 | $1 $2 $49 $129 $399 $999 | 2026-11-22 |
 | [Directory World](https://directoryworld.net/) | 51 | no | 1 | 0 | – | 2026-11-22 |
 | [opentools.ai](https://opentools.ai/) | 51 | no | 1 | 0 | – | 2026-10-11 |
+| [CSS Nectar](https://cssnectar.com/suggest-site/) | 50 | no | 1 | 0 | $9 $9.00 | 2026-12-03 |
 | [siteefy.com](https://siteefy.com/submit-tool) | 50 | no | 1 | 0 | $0 $20 $39 | 2026-11-30 |
 | [Tech Base Directory](https://techbasedirectory.com/submit-product) | 50 | no | 0 | 0 | $10 $30 $40 $49 $91 $140 | 2026-11-29 |
 | [AI Toolhouse](https://aitoolhouse.gumroad.com/l/submit-tool) | 49 | no | 0 | 0 | $80 | 2026-11-20 |
 | [creati.ai](https://creati.ai/submit-ai/submit-your-ai/) | 49 | no | 1 | 0 | $10 $20 $40 $69 $99 | 2026-11-29 |
 | [toolbit.ai](https://www.toolbit.ai/login) | 49 | no | 1 | 0 | $29 | 2026-11-19 |
 | [M Micro Saas Examples](https://www.microsaasexamples.com/submit) | 48 | no | 0 | 0 | $5 | 2026-11-29 |
+| [aitoolsexplorer.com](https://aitoolsexplorer.com/submit-ai-tool/) | 47 | no | 1 | 0 | $49 | 2026-12-05 |
 | [Apps 400](https://apps400.com/submit-your-application-for-review) | 47 | no | 0 | 0 | $49 $349 | 2026-11-20 |
 | [AIGO.tools](https://aigo.tools/submit) | 46 | no | 0 | 0 | $12 $79 | 2026-11-20 |
 | [B Built At Lightspeed](https://www.builtatlightspeed.com/submit) | 46 | no | 1 | 0 | $79 | 2026-10-24 |
@@ -328,6 +346,7 @@ No free way in. Prices are what we saw at the time.
 | [tipseason.com/ai-tools](https://www.tipseason.com/ai-tools/submit) | 43 | no | 2 | 0 | $30 $49 $99 | 2026-11-29 |
 | [bestofai.io](https://bestofai.io/submit/) | 42 | no | 1 | 0 | $29 $99 | 2026-12-01 |
 | [aitools.fyi](https://aitools.fyi/) | 41 | no | 1 | 0 | $37 | 2026-10-11 |
+| [popularaitools.ai/ai-tool-categories](https://popularaitools.ai/submit-a-tool) | 41 | no | 1 | 0 | – | 2026-12-05 |
 | [theailibrary.co](https://www.theailibrary.co/login) | 41 | no | 1 | 0 | – | 2026-11-20 |
 | [goldpenguin.org](https://goldpenguin.org/submit-product/) | 40 | no | 0 | 0 | $99 | 2026-11-29 |
 | [Snapmunk](https://startups.snapmunk.com/join) | 40 | no | 0 | 0 | $19.99 $39.99 $200.00 $400.00 | 2026-11-20 |
@@ -347,8 +366,10 @@ No free way in. Prices are what we saw at the time.
 | [itirupati.com/ai-tools-apps](https://itirupati.com/submit-your-app-tool/) | 36 | no | 1 | 0 | $19 $79 | 2026-10-22 |
 | [simplifyaitools.com](https://simplifyaitools.com/submit-tool/) | 36 | no | 0 | 0 | $11 $16 $26 $27 $53 $64 | 2026-11-20 |
 | [toolkitly.com](https://www.toolkitly.com/login) | 36 | no | 1 | 0 | $19.99 $20 | 2026-11-30 |
+| [aidepot.co](https://aidepot.co/) | 35 | no | 1 | 0 | $19 | 2026-12-05 |
 | [PayOnceApps](https://payonceapps.com/auth/login) | 35 | no | 1 | 0 | – | 2026-10-26 |
 | [perchance-ai.net](https://perchance-ai.net/submit) | 35 | no | 0 | 0 | $9 $39 | 2026-11-29 |
+| [T Toolfolio](https://toolfolio.io/) | 35 | no | 1 | 0 | – | 2026-12-05 |
 | [We <3 Wordpress](https://welovewp.com/submit/) | 35 | no | 0 | 0 | $10 $29 $69 | 2026-11-20 |
 | [Flat Trendz](https://flattrendz.com/submit-a-site/) | 34 | no | 0 | 0 | $10 | 2026-11-20 |
 | [aicenter.ai](https://aicenter.ai/submit-tools) | 33 | no | 1 | 0 | $15 $45 $65 | 2026-10-23 |
@@ -373,27 +394,25 @@ No free way in. Prices are what we saw at the time.
 | [saashunt.net](https://saashunt.net/) | – | no | 1 | 0 | $19 | 2026-11-15 |
 | [superintelligencedirectory.com](https://superintelligencedirectory.com/) | – | no | 1 | 0 | – | 2026-10-10 |
 
-## Accepted several times, never seen a listing (24)
+## Accepted several times, never seen a listing (22)
 
 We submitted 3+ products, the form said OK each time, and none of them ever showed up.
 
 | Directory | Authority | Free? | Tested | Listed | Checked |
 |---|---|---|---|---|---|
-| [PeerPush](https://peerpush.com/submit) | 70 | yes | 13 | 0 | 2026-11-30 |
 | [AI工具网](https://www.ai138.com/submit) | 66 | yes | 9 | 0 | 2026-11-20 |
-| [PeerPush](https://peerpush.net/) | 66 | yes | 9 | 0 | 2026-11-29 |
-| [Dev Hunt](https://devhunt.org/login) | 57 | yes | 17 | 0 | 2026-11-27 |
+| [Dev Hunt](https://devhunt.org/login) | 57 | yes | 17 | 0 | 2026-12-06 |
 | [dropyourai.com](https://www.dropyourai.com/submit-tool) | 56 | yes | 5 | 0 | 2026-10-25 |
 | [AI Tools Marketer](https://aitoolsmarketer.com/submit/) | 55 | yes | 4 | 0 | 2026-10-24 |
-| [manytools.ai](https://manytools.ai/submit-tool/) | 51 | yes | 9 | 0 | 2026-12-02 |
+| [manytools.ai](https://manytools.ai/submit-tool/) | 51 | yes | 9 | 0 | 2026-12-05 |
 | [Addonbiz](https://www.addonbiz.com/add-your-listing/) | 50 | yes | 18 | 0 | 2026-11-19 |
-| [S SaaS Page](https://www.saaspa.ge/auth/signin) | 50 | yes | 16 | 0 | 2026-12-02 |
+| [S SaaS Page](https://www.saaspa.ge/auth/signin) | 50 | yes | 16 | 0 | 2026-12-04 |
 | [Being Guru](https://beingguru.com/submit-startup/) | 48 | yes | 20 | 0 | 2026-12-02 |
 | [L Latka](https://getlatka.com/add) | 48 | yes | 9 | 0 | 2026-11-21 |
-| [insidr.ai](https://www.insidr.ai/submit-tools/) | 48 | yes | 9 | 0 | 2026-11-22 |
+| [insidr.ai](https://www.insidr.ai/submit-tools/) | 48 | yes | 10 | 0 | 2026-12-05 |
 | [findstack](https://findstack.com/signup) | 47 | yes | 13 | 0 | 2026-11-16 |
 | [1 10015 Tools](https://10015.io/product-finder/submit) | 38 | yes | 19 | 0 | 2026-11-30 |
-| [eBool](https://www.ebool.com/submit) | 38 | yes | 19 | 0 | 2026-11-29 |
+| [eBool](https://www.ebool.com/submit) | 38 | yes | 21 | 0 | 2026-12-06 |
 | [Toools.design](https://www.toools.design/suggest-a-tool) | 38 | yes | 17 | 0 | 2026-11-24 |
 | [Alpha Digits](https://alphadigits.com/submit-app-for-review/) | 36 | yes | 19 | 0 | 2026-12-02 |
 | [Nextool AI](https://nextool.ai/submit-a-tool/) | 36 | yes | 9 | 0 | 2026-11-24 |
@@ -402,39 +421,38 @@ We submitted 3+ products, the form said OK each time, and none of them ever show
 | [FiveTaco](https://fivetaco.com/submit) | 35 | yes | 17 | 0 | 2026-12-02 |
 | [Business ToolVault](https://www.businesstoolvault.com/) | 34 | yes | 19 | 0 | 2026-11-27 |
 | [Best Web Design Tools](https://bestwebdesigntools.com/submit) | 32 | yes | 17 | 0 | 2026-11-27 |
-| [Cloud Findr](https://www.cloudfindr.co/login) | 32 | yes | 18 | 0 | 2026-11-27 |
+| [Cloud Findr](https://www.cloudfindr.co/login) | 32 | yes | 18 | 0 | 2026-12-03 |
 
-## Tried, couldn't get through (76)
+## Tried, couldn't get through (84)
 
 We tried and got stuck: captcha, broken form, login loop, or no submit page.
 
 | Directory | Authority | Free? | Tested | Listed | Checked |
 |---|---|---|---|---|---|
-| [addYP.com](https://addyp.com/listings) | 75 | – | 1 | 0 | 2026-11-23 |
-| [glama.ai](https://glama.ai/) | 74 | – | 1 | 0 | 2026-11-24 |
-| [AstroDir](https://astrodir.com/new) | 73 | yes | 8 | 0 | 2026-11-30 |
+| [addYP.com](https://addyp.com/listings) | 75 | – | 1 | 0 | 2026-12-05 |
+| [AstroDir](https://astrodir.com/new) | 73 | yes | 9 | 0 | 2026-12-04 |
 | [FreeListingIndia](https://www.freelistingindia.in/listings) | 72 | – | 14 | 0 | 2026-11-19 |
 | [FreeListingUSA](https://www.freelistingusa.com/listings) | 72 | – | 14 | 0 | 2026-11-19 |
 | [GetListedUAE](https://www.getlisteduae.com/listings) | 72 | – | 12 | 0 | 2026-11-19 |
 | [Digital Agency Network](https://digitalagencynetwork.com/submit-event/) | 68 | – | 1 | 0 | 2026-11-29 |
 | [idoras.com](https://idoras.com/) | 68 | – | 1 | 0 | 2026-11-22 |
-| [Software Suggest](https://www.softwaresuggest.com/training-software) | 68 | yes | 5 | 0 | 2026-11-29 |
-| [Finances Online](https://financesonline.com/add-product/) | 67 | – | 2 | 0 | 2026-11-21 |
-| [aimonstr.com](https://aimonstr.com/) | 66 | – | 1 | 0 | 2026-11-26 |
+| [Software Suggest](https://www.softwaresuggest.com/training-software) | 68 | yes | 5 | 0 | 2026-12-05 |
 | [One Page Love](https://onepagelove.com/submit) | 66 | – | 1 | 0 | 2026-10-11 |
 | [Invest in startups](https://startupxplore.com/en/login/auth) | 66 | – | 1 | 0 | 2026-11-22 |
 | [BizToBiz.org](https://biztobiz.org/) | 62 | – | 1 | 0 | 2026-11-22 |
 | [P Project Hunt](https://projecthunt.me/submit/) | 62 | yes | 4 | 0 | 2026-11-21 |
+| [stackviv.ai](https://stackviv.ai/submit) | 62 | – | 1 | 0 | 2026-12-03 |
+| [Techreviewer](https://techreviewer.co/) | 62 | – | 1 | 0 | 2026-12-03 |
 | [Changelog](https://changelog.com/news/submit) | 61 | – | 12 | 0 | 2026-11-03 |
 | [Dev Resources](https://devresourc.es/) | 61 | yes | 12 | 0 | 2026-11-03 |
 | [Public APIs](https://publicapis.dev/) | 61 | yes | 1 | 0 | 2026-10-21 |
-| [aigotools.com/en](https://aigotools.com/) | 59 | – | 1 | 0 | 2026-12-01 |
 | [SaaS Tools](https://saasaitools.com/signup/) | 59 | – | 1 | 0 | 2026-10-27 |
 | [Springwise](https://springwise.com/submit-an-innovation/) | 59 | – | 2 | 0 | 2026-11-29 |
 | [aishenqi.net](https://aishenqi.net/submit-aitool) | 58 | – | 1 | 0 | 2026-11-26 |
-| [Crowd Reviews](https://www.crowdreviews.com/new-zealand) | 58 | – | 1 | 0 | 2026-11-23 |
+| [Crowd Reviews](https://www.crowdreviews.com/new-zealand) | 58 | – | 1 | 0 | 2026-12-06 |
 | [indiepa.ge](https://indiepa.ge/add) | 57 | – | 1 | 0 | 2026-11-23 |
-| [Place123.net](https://www.place123.net/add) | 56 | yes | 2 | 0 | 2026-11-27 |
+| [aitoolsnetwork.com](https://aitoolsnetwork.com/) | 56 | – | 1 | 0 | 2026-12-05 |
+| [T Top Free AI Tools](https://topfreeaitools.com/) | 56 | – | 1 | 0 | 2026-12-05 |
 | [Thing Testing](https://thingtesting.com/submit-brand) | 55 | – | 14 | 0 | 2026-11-06 |
 | [ilovefreesoftware.com](https://ilovefreesoftware.com/) | 54 | – | 1 | 0 | 2026-11-23 |
 | [Made With Vuejs](https://madewithvuejs.com/submit) | 54 | – | 4 | 0 | 2026-11-29 |
@@ -442,35 +460,41 @@ We tried and got stuck: captcha, broken form, login loop, or no submit page.
 | [Web Design Inspiration](https://www.webdesign-inspiration.com/submit) | 53 | – | 2 | 0 | 2026-11-30 |
 | [allgpts.co](https://allgpts.co/) | 52 | – | 3 | 0 | 2026-10-13 |
 | [Startup Ranking](https://startupranking.com/) | 52 | – | 1 | 0 | 2026-12-02 |
-| [Digital Marketing Deal](https://digitalmarketingdeal.com/submit-resume) | 51 | yes | 18 | 0 | 2026-11-29 |
+| [Digital Marketing Deal](https://digitalmarketingdeal.com/submit-resume) | 51 | yes | 19 | 0 | 2026-12-05 |
 | [OSSsoftware.org](https://osssoftware.org/) | 50 | – | 1 | 0 | 2026-11-23 |
-| [mogudh.com](https://www.mogudh.com/submit) | 49 | – | 10 | 0 | 2026-11-26 |
+| [mogudh.com](https://www.mogudh.com/submit) | 49 | – | 11 | 0 | 2026-12-06 |
 | [Promote Project](https://www.promoteproject.com/) | 48 | – | 1 | 0 | 2026-11-03 |
 | [Tulimoa](https://tulimoa.com/submit) | 47 | – | 6 | 0 | 2026-11-22 |
+| [toolnav.ai](https://toolnav.ai/submit) | 46 | – | 1 | 0 | 2026-12-05 |
+| [vibecafe.ai](https://vibecafe.ai/news) | 46 | – | 1 | 0 | 2026-12-05 |
 | [A Alternatives](https://alternatives.co/) | 45 | – | 1 | 0 | 2026-11-23 |
-| [Educator Tools](https://aieducator.tools/newsletter) | 43 | – | 1 | 0 | 2026-12-02 |
+| [Educator Tools](https://aieducator.tools/newsletter) | 43 | – | 1 | 0 | 2026-12-04 |
 | [openfuture.ai](https://openfuture.ai/submit-tool) | 43 | – | 3 | 0 | 2026-11-24 |
 | [thataicollection.com](https://thataicollection.com/submit/) | 43 | – | 1 | 0 | 2026-12-01 |
-| [OpenClawDir](https://openclawdir.com/submit/skill) | 42 | yes | 1 | 0 | 2026-11-29 |
+| [OpenClawDir](https://openclawdir.com/submit/skill) | 42 | yes | 2 | 0 | 2026-12-03 |
 | [B Based Tools](https://www.basedtools.ai/signin) | 41 | – | 3 | 0 | 2026-11-24 |
-| [Growth Junkie](https://growthjunkie.com/register/) | 39 | – | 18 | 0 | 2026-11-29 |
+| [Maker Pad](https://makerpad.co/) | 41 | – | 2 | 0 | 2026-12-05 |
+| [Growth Junkie](https://growthjunkie.com/register/) | 39 | – | 20 | 0 | 2026-12-06 |
+| [aitoolfor.org](https://aitoolfor.org/) | 38 | – | 1 | 0 | 2026-12-06 |
 | [Indie Goodies](https://indiegoodies.com/) | 38 | – | 1 | 0 | 2026-11-23 |
 | [freeaitool.ai](https://freeaitool.ai/new) | 37 | yes | 1 | 0 | 2026-11-24 |
+| [aibucket.io/ai-tools](https://aibucket.io/contact-us) | 36 | – | 1 | 0 | 2026-12-05 |
 | [AI 星图](https://www.myaiexp.com/zh/submit) | 36 | – | 1 | 0 | 2026-11-13 |
-| [shipyardhq.dev](https://shipyardhq.dev/) | 36 | – | 1 | 0 | 2026-11-03 |
+| [shipyardhq.dev](https://shipyardhq.dev/) | 36 | – | 1 | 0 | 2026-12-03 |
 | [EZWeb Directory](https://ezwebdirectory.com/) | 35 | – | 2 | 0 | 2026-11-22 |
-| [mavtools.com](https://mavtools.com/listing-plans/) | 35 | – | 3 | 0 | 2026-11-29 |
+| [mavtools.com](https://mavtools.com/listing-plans/) | 35 | – | 4 | 0 | 2026-12-04 |
 | [Workspaces](https://workspaces.xyz/submit) | 34 | – | 1 | 0 | 2026-10-15 |
-| [servicelist.io](https://servicelist.io/submit) | 33 | – | 1 | 0 | 2026-12-02 |
+| [Aicyclopedia](https://aicyclopedia.com/submit-your-ai-tool/) | 33 | – | 1 | 0 | 2026-12-05 |
+| [servicelist.io](https://servicelist.io/submit) | 33 | – | 2 | 0 | 2026-12-05 |
 | [AI Gems](https://aigems.net/submit) | 32 | yes | 1 | 0 | 2026-11-23 |
 | [Super Launch](https://superlaunch.in/submit) | 32 | yes | 2 | 0 | 2026-11-17 |
 | [Tool Battles](https://toolbattles.com/) | 32 | – | 7 | 0 | 2026-11-24 |
 | [toolhunt.io](https://toolhunt.io/) | 32 | – | 1 | 0 | 2026-10-11 |
-| [AI Dude](https://aidude.info/submit-your-tool) | 31 | yes | 4 | 0 | 2026-12-01 |
+| [AI Dude](https://aidude.info/submit-your-tool) | 31 | yes | 4 | 0 | 2026-12-05 |
 | [AppsListo](https://appslisto.com/submit-your-app/) | 31 | – | 1 | 0 | 2026-11-23 |
-| [future-pedia.com](https://future-pedia.com/submit-tool/) | 31 | – | 1 | 0 | 2026-11-25 |
+| [future-pedia.com](https://future-pedia.com/submit-tool/) | 31 | – | 2 | 0 | 2026-12-05 |
 | [ailistify.com](https://www.ailistify.com/login) | 30 | – | 1 | 0 | 2026-11-24 |
-| [AI Tool Board](https://aitoolboard.com/) | 28 | – | 1 | 0 | 2026-11-03 |
+| [AI Tool Board](https://aitoolboard.com/) | 29 | – | 1 | 0 | 2026-11-03 |
 | [ki-suche.io](https://ki-suche.io/) | 27 | – | 2 | 0 | 2026-10-11 |
 | [ainavbar.ai](https://ainavbar.ai/) | – | – | 2 | 0 | 2026-10-11 |
 | [aisotools.com](https://aisotools.com/) | – | – | 2 | 0 | 2026-10-11 |
@@ -481,6 +505,9 @@ We tried and got stuck: captcha, broken form, login loop, or no submit page.
 | [hao.archcookie.com](https://hao.archcookie.com/) | – | – | 1 | 0 | 2026-10-11 |
 | [producthubx.com](https://producthubx.com/) | – | – | 1 | 0 | 2026-11-23 |
 | [pulsemcp.com](https://pulsemcp.com/) | – | – | 1 | 0 | 2026-11-23 |
+| [thatsm](https://thatsm/) | – | – | 1 | 0 | 2026-12-06 |
+| [thatsm_y.ai](https://thatsm_y.ai/) | – | – | 1 | 0 | 2026-12-06 |
+| [thatsm-y.ai](https://thatsm-y.ai/) | – | – | 1 | 0 | 2026-12-06 |
 | [tools.raisedigital.io](https://tools.raisedigital.io/) | – | – | 1 | 0 | 2026-10-10 |
 | [uno.directory](https://uno.directory/) | – | – | 1 | 0 | 2026-10-11 |
 | [wayfindio.com](https://wayfindio.com/) | – | – | 1 | 0 | 2026-10-11 |
@@ -503,7 +530,7 @@ Part of a network of template directories that cross-link each other and sell "D
 |---|---|---|---|---|---|
 | [twelve.tools](https://twelve.tools/) | 75 | – | 1 | 0 | 2026-10-10 |
 | [directoryecho.com](https://directoryecho.com/login) | 58 | – | 4 | 0 | 2026-11-30 |
-| [NavFolders](https://navfolders.com/submit) | 57 | – | 2 | 0 | 2026-12-02 |
+| [NavFolders](https://navfolders.com/submit) | 57 | badge | 2 | 0 | 2026-12-06 |
 | [LaunchClash](https://launchclash.com/submit) | 55 | no | 1 | 0 | 2026-11-03 |
 | [saasfield.com](https://saasfield.com/submit) | 47 | no | 1 | 0 | 2026-11-03 |
 | [directory10.org](https://directory10.org/submit.php) | 45 | yes | 2 | 0 | 2026-11-29 |

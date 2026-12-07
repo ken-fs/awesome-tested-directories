@@ -1,5 +1,53 @@
 # Changelog
 
+## 2026-12-07
+
+Changed:
+
+- `peerpush.com`: Accepted several times, never seen a listing → **Listed, dofollow link verified**
+- `peerpush.net`: Accepted several times, never seen a listing → **Listed, dofollow link verified**
+- `ask-directory.com`: Submission accepted, listing not seen yet → **Listed, dofollow link verified**
+- `hunt0.com`: Submission accepted, listing not seen yet → **Listed, nofollow**
+- `thetooldirectory.com`: Submission accepted, listing not seen yet → **Listed, nofollow**
+- `glama.ai`: Tried, couldn't get through → **Listed (link type not checked yet)**
+- `trylaunch.ai`: Submission accepted, listing not seen yet → **Listed (link type not checked yet)**
+- `nologin.tools`: Submission accepted, listing not seen yet → **Listed (link type not checked yet)**
+- `mcpservers.org`: Submission accepted, listing not seen yet → **Listed (link type not checked yet)**
+- `aimonstr.com`: Tried, couldn't get through → **Free only if you add their badge / backlink**
+- `aigotools.com`: Tried, couldn't get through → **Free only if you add their badge / backlink**
+- `place123.net`: Tried, couldn't get through → **Free only if you add their badge / backlink**
+- `financesonline.com`: Tried, couldn't get through → **Paid only**
+
+Added:
+
+- `aicoming.net`: Listed, nofollow
+- `best-ai.org`: Submission accepted, listing not seen yet
+- `seekais.com`: Submission accepted, listing not seen yet
+- `libhunt.com`: Submission accepted, listing not seen yet
+- `seekme.ai`: Submission accepted, listing not seen yet
+- `awesome.video`: Submission accepted, listing not seen yet
+- `thatsmay.ai`: Submission accepted, listing not seen yet
+- `crozdesk.com`: Paid only
+- `woy.ai`: Paid only
+- `cssnectar.com`: Paid only
+- `aitoolsexplorer.com`: Paid only
+- `popularaitools.ai`: Paid only
+- `aidepot.co`: Paid only
+- `toolfolio.io`: Paid only
+- `stackviv.ai`: Tried, couldn't get through
+- `techreviewer.co`: Tried, couldn't get through
+- `aitoolsnetwork.com`: Tried, couldn't get through
+- `topfreeaitools.com`: Tried, couldn't get through
+- `toolnav.ai`: Tried, couldn't get through
+- `vibecafe.ai`: Tried, couldn't get through
+- `makerpad.co`: Tried, couldn't get through
+- `aitoolfor.org`: Tried, couldn't get through
+- `aibucket.io`: Tried, couldn't get through
+- `aicyclopedia.com`: Tried, couldn't get through
+- `thatsm`: Tried, couldn't get through
+- `thatsm_y.ai`: Tried, couldn't get through
+- `thatsm-y.ai`: Tried, couldn't get through
+
 ## 2026-12-02
 
 Added:
