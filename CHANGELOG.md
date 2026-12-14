@@ -1,5 +1,48 @@
 # Changelog
 
+## 2026-12-14
+
+Changed:
+
+- `shipyardhq.dev`: Tried, couldn't get through → **Listed, dofollow link verified**
+- `nologin.tools`: Listed (link type not checked yet) → **Listed, dofollow link verified**
+- `bestwebdesigntools.com`: Accepted several times, never seen a listing → **Listed, dofollow link verified**
+- `toolatlas.io`: Submission accepted, listing not seen yet → **Listed, nofollow**
+- `manytools.ai`: Accepted several times, never seen a listing → **Submission accepted, listing not seen yet**
+- `whatlaunched.today`: Tried, couldn't get through → **Submission accepted, listing not seen yet**
+- `aieducator.tools`: Tried, couldn't get through → **Submission accepted, listing not seen yet**
+- `toolnav.ai`: Tried, couldn't get through → **Paid only**
+- `thataicollection.com`: Tried, couldn't get through → **Paid only**
+
+Added:
+
+- `linkcentre.com`: Listed, dofollow link verified
+- `qiita.com`: Listed (link type not checked yet)
+- `mcpshelf.co`: Submission accepted, listing not seen yet
+- `aiai.tools`: Submission accepted, listing not seen yet
+- `techpluto.com`: Submission accepted, listing not seen yet
+- `baipiaoji.com`: Submission accepted, listing not seen yet
+- `techtrendin.com`: Free only if you add their badge / backlink
+- `aimojo.io`: Paid only
+- `poweredbyai.app`: Paid only
+- `saasworthy.com`: Tried, couldn't get through
+- `smtoai.com`: Tried, couldn't get through
+- `futurepedia.io`: Tried, couldn't get through
+- `gpt3demo.com`: Tried, couldn't get through
+- `meoai.net`: Tried, couldn't get through
+- `ainavtool.com`: Tried, couldn't get through
+- `theee.ai`: Tried, couldn't get through
+- `aitools.lol`: Tried, couldn't get through
+- `supertools.therundown.ai`: Tried, couldn't get through
+- `aitoolmall.com`: Tried, couldn't get through
+- `forwardfuture.ai`: Tried, couldn't get through
+- `fundl.us`: Tried, couldn't get through
+- `omotenashird.com`: Tried, couldn't get through
+- `refined.so`: Tried, couldn't get through
+- `startupresources.io`: Tried, couldn't get through
+- `aiawesome.com`: Tried, couldn't get through
+- `nanai.tools`: Tried, couldn't get through
+
 ## 2026-12-07
 
 Changed:
