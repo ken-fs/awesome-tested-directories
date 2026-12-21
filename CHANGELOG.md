@@ -1,5 +1,106 @@
 # Changelog
 
+## 2026-12-21
+
+Changed:
+
+- `startupbuffer.com`: Submission accepted, listing not seen yet → **Listed, dofollow link verified**
+- `productwatch.io`: Submission accepted, listing not seen yet → **Listed, dofollow link verified**
+- `huntscreens.com`: Submission accepted, listing not seen yet → **Listed, nofollow**
+- `indiehackers.com`: Submission accepted, listing not seen yet → **Listed (link type not checked yet)**
+- `whatsthebigdata.com`: Free only if you add their badge / backlink → **Paid only**
+- `nextbigproduct.com`: Submission accepted, listing not seen yet → **Accepted several times, never seen a listing**
+- `bai.tools`: Submission accepted, listing not seen yet → **Accepted several times, never seen a listing**
+- `startupstash.com`: Submission accepted, listing not seen yet → **Accepted several times, never seen a listing**
+- `guideofaitool.com`: Submission accepted, listing not seen yet → **Accepted several times, never seen a listing**
+- `listedai.co`: Submission accepted, listing not seen yet → **Accepted several times, never seen a listing**
+- `aitophub.com`: Submission accepted, listing not seen yet → **Accepted several times, never seen a listing**
+- `magicbox.tools`: Free only if you add their badge / backlink → **Site down**
+- `allgpts.co`: Tried, couldn't get through → **Site down**
+- `toolspedia.io`: Paid only → **Site down**
+
+Added:
+
+- `aitoolsrecap.com`: Listed, nofollow
+- `download.cnet.com`: Submission accepted, listing not seen yet
+- `opensourcealternative.to`: Submission accepted, listing not seen yet
+- `rankmyai.com`: Submission accepted, listing not seen yet
+- `fosshunter.com`: Submission accepted, listing not seen yet
+- `every-ai.com`: Submission accepted, listing not seen yet
+- `lachief.io`: Submission accepted, listing not seen yet
+- `resource.fyi`: Submission accepted, listing not seen yet
+- `fastpedia.io`: Submission accepted, listing not seen yet
+- `opensourcealternatives.to`: Free only if you add their badge / backlink
+- `aijourney.so`: Free only if you add their badge / backlink
+- `realtest.org`: Free only if you add their badge / backlink
+- `serchen.com`: Paid only
+- `aitoolmate.com`: Paid only
+- `nextbigwhat.com`: Paid only
+- `nimb.com`: Paid only
+- `snapmunk.com`: Paid only
+- `theaisurf.com`: Paid only
+- `toptool.app`: Paid only
+- `aiforeveryone.org`: Paid only
+- `eliteai.tools`: Paid only
+- `appscribed.com`: Paid only
+- `findmyaitool.com`: Paid only
+- `webcurate.co`: Paid only
+- `aitools.sh`: Paid only
+- `aitoolsone.com`: Paid only
+- `seohubdirectory.com`: Paid only
+- `toolai.io`: Paid only
+- `1000.tools`: Paid only
+- `hdrobots.com`: Paid only
+- `lizspire.com`: Paid only
+- `afthemes.com`: Tried, couldn't get through
+- `provenexpert.com`: Tried, couldn't get through
+- `featuredcustomers.com`: Tried, couldn't get through
+- `majorgeeks.com`: Tried, couldn't get through
+- `bizbangboom.com`: Tried, couldn't get through
+- `code.market`: Tried, couldn't get through
+- `macupdate.com`: Tried, couldn't get through
+- `stackshare.io`: Tried, couldn't get through
+- `uniquethis.com`: Tried, couldn't get through
+- `marsx.dev`: Tried, couldn't get through
+- `techdirectory.io`: Tried, couldn't get through
+- `bestofai.com`: Tried, couldn't get through
+- `indiehackerstacks.com`: Tried, couldn't get through
+- `scoutforge.net`: Tried, couldn't get through
+- `business-software.com`: Tried, couldn't get through
+- `joinsecret.com`: Tried, couldn't get through
+- `linkdr.com`: Tried, couldn't get through
+- `provider.softwarereviews.com`: Tried, couldn't get through
+- `feedough.com`: Tried, couldn't get through
+- `akama.com`: Tried, couldn't get through
+- `gpt4demo.com`: Tried, couldn't get through
+- `orynth.dev`: Tried, couldn't get through
+- `similarsitesearch.com`: Tried, couldn't get through
+- `swovo.com`: Tried, couldn't get through
+- `buzzmatic.net`: Tried, couldn't get through
+- `ailternative.com`: Tried, couldn't get through
+- `genai.works`: Tried, couldn't get through
+- `cuspera.com`: Tried, couldn't get through
+- `moge.ai`: Tried, couldn't get through
+- `thenextaitool.com`: Tried, couldn't get through
+- `appvita.com`: Tried, couldn't get through
+- `reviewai.net`: Tried, couldn't get through
+- `nocodedevs.com`: Tried, couldn't get through
+- `airadar.getinference.com`: Tried, couldn't get through
+- `toolsforhumans.ai`: Tried, couldn't get through
+- `mate.tools`: Tried, couldn't get through
+- `aitools.neilpatel.com`: Tried, couldn't get through
+- `canopydirectory.com`: Tried, couldn't get through
+- `gogetgpt.com`: Tried, couldn't get through
+- `uigoodies.com`: Tried, couldn't get through
+- `techpilot.ai`: Tried, couldn't get through
+- `discovertheai.com`: Tried, couldn't get through
+- `probedex.ai`: Tried, couldn't get through
+- `saassurf.com`: Tried, couldn't get through
+- `techendo.com`: Tried, couldn't get through
+- `nextgentools.me`: Tried, couldn't get through
+- `aiatoolsrecap.com`: Tried, couldn't get through
+- `nextaitool.com`: Tried, couldn't get through
+
 ## 2026-12-14
 
 Changed:

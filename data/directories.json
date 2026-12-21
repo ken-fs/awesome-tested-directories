@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14",
- "count": 469,
+ "updated": "2026-12-21",
+ "count": 541,
  "directories": [
   {
    "domain": "trafficdirectory.org",
@@ -41,15 +41,15 @@
    ],
    "login_required": true,
    "captcha": null,
-   "submissions_tested": 18,
-   "submissions_accepted": 13,
+   "submissions_tested": 20,
+   "submissions_accepted": 15,
    "listings_verified": 3,
    "dofollow_seen": 3,
    "nofollow_seen": 0,
-   "listing_rate": 0.23,
+   "listing_rate": 0.2,
    "days_to_listing_max": 39,
    "link_network": false,
-   "last_checked": "2026-12-08"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "linkcentre.com",
@@ -62,15 +62,15 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 25,
-   "submissions_accepted": 25,
-   "listings_verified": 22,
-   "dofollow_seen": 13,
+   "submissions_tested": 26,
+   "submissions_accepted": 26,
+   "listings_verified": 25,
+   "dofollow_seen": 15,
    "nofollow_seen": 0,
-   "listing_rate": 0.88,
+   "listing_rate": 0.96,
    "days_to_listing_max": 5,
    "link_network": false,
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-21"
   },
   {
    "domain": "peerpush.net",
@@ -92,6 +92,48 @@
    "days_to_listing_max": 57,
    "link_network": false,
    "last_checked": "2026-12-13"
+  },
+  {
+   "domain": "startupbuffer.com",
+   "name": "Startup Buffer",
+   "submit_url": "https://startupbuffer.com/",
+   "verdict": "dofollow_verified",
+   "authority": 63,
+   "free_submission": true,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 2,
+   "submissions_accepted": 2,
+   "listings_verified": 2,
+   "dofollow_seen": 2,
+   "nofollow_seen": 0,
+   "listing_rate": 1,
+   "days_to_listing_max": 28,
+   "link_network": false,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "domain": "productwatch.io",
+   "name": "productwatch.io",
+   "submit_url": "https://productwatch.io/newsletters",
+   "verdict": "dofollow_verified",
+   "authority": 60,
+   "free_submission": true,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 9,
+   "submissions_accepted": 8,
+   "listings_verified": 3,
+   "dofollow_seen": 3,
+   "nofollow_seen": 0,
+   "listing_rate": 0.38,
+   "days_to_listing_max": 33,
+   "link_network": false,
+   "last_checked": "2026-12-21"
   },
   {
    "domain": "huntifyai.com",
@@ -151,15 +193,15 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 11,
-   "submissions_accepted": 10,
-   "listings_verified": 10,
-   "dofollow_seen": 9,
+   "submissions_tested": 13,
+   "submissions_accepted": 12,
+   "listings_verified": 11,
+   "dofollow_seen": 10,
    "nofollow_seen": 0,
-   "listing_rate": 1,
+   "listing_rate": 0.92,
    "days_to_listing_max": 4,
    "link_network": false,
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-21"
   },
   {
    "domain": "sideprojects.net",
@@ -172,15 +214,15 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 18,
-   "submissions_accepted": 3,
+   "submissions_tested": 19,
+   "submissions_accepted": 2,
    "listings_verified": 3,
    "dofollow_seen": 3,
    "nofollow_seen": 0,
    "listing_rate": 1,
    "days_to_listing_max": 2,
    "link_network": false,
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "skipthecad.com",
@@ -214,15 +256,15 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 3,
-   "submissions_accepted": 3,
-   "listings_verified": 3,
+   "submissions_tested": 13,
+   "submissions_accepted": 6,
+   "listings_verified": 5,
    "dofollow_seen": 1,
    "nofollow_seen": 2,
-   "listing_rate": 1,
-   "days_to_listing_max": 1,
+   "listing_rate": 0.83,
+   "days_to_listing_max": 0,
    "link_network": false,
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-19"
   },
   {
    "domain": "shipyardhq.dev",
@@ -257,14 +299,14 @@
    "login_required": null,
    "captcha": null,
    "submissions_tested": 22,
-   "submissions_accepted": 17,
+   "submissions_accepted": 16,
    "listings_verified": 3,
    "dofollow_seen": 2,
    "nofollow_seen": 0,
-   "listing_rate": 0.18,
+   "listing_rate": 0.19,
    "days_to_listing_max": 41,
    "link_network": false,
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-17"
   },
   {
    "domain": "bestwebdesigntools.com",
@@ -280,15 +322,15 @@
    ],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 21,
-   "submissions_accepted": 6,
-   "listings_verified": 2,
-   "dofollow_seen": 2,
+   "submissions_tested": 22,
+   "submissions_accepted": 15,
+   "listings_verified": 5,
+   "dofollow_seen": 5,
    "nofollow_seen": 0,
    "listing_rate": 0.33,
-   "days_to_listing_max": 7,
+   "days_to_listing_max": 6,
    "link_network": false,
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-21"
   },
   {
    "domain": "yizhan.club",
@@ -301,15 +343,15 @@
    "paid_prices_seen": [],
    "login_required": true,
    "captcha": null,
-   "submissions_tested": 10,
-   "submissions_accepted": 10,
-   "listings_verified": 7,
-   "dofollow_seen": 7,
+   "submissions_tested": 12,
+   "submissions_accepted": 11,
+   "listings_verified": 11,
+   "dofollow_seen": 11,
    "nofollow_seen": 0,
-   "listing_rate": 0.7,
-   "days_to_listing_max": 9,
+   "listing_rate": 1,
+   "days_to_listing_max": 8,
    "link_network": false,
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-21"
   },
   {
    "domain": "memeroute.tools",
@@ -387,15 +429,15 @@
    ],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 23,
-   "submissions_accepted": 21,
-   "listings_verified": 22,
+   "submissions_tested": 25,
+   "submissions_accepted": 23,
+   "listings_verified": 24,
    "dofollow_seen": 0,
-   "nofollow_seen": 22,
+   "nofollow_seen": 24,
    "listing_rate": 1,
    "days_to_listing_max": 4,
    "link_network": false,
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-21"
   },
   {
    "domain": "navs.site",
@@ -408,43 +450,22 @@
    "paid_prices_seen": [],
    "login_required": true,
    "captcha": true,
-   "submissions_tested": 6,
-   "submissions_accepted": 6,
-   "listings_verified": 6,
+   "submissions_tested": 12,
+   "submissions_accepted": 11,
+   "listings_verified": 11,
    "dofollow_seen": 0,
-   "nofollow_seen": 6,
+   "nofollow_seen": 10,
    "listing_rate": 1,
    "days_to_listing_max": 1,
    "link_network": false,
-   "last_checked": "2026-12-07"
-  },
-  {
-   "domain": "whattheai.tech",
-   "name": "whattheai.tech",
-   "submit_url": "https://whattheai.tech/login",
-   "verdict": "listed_nofollow",
-   "authority": 53,
-   "free_submission": true,
-   "requires_badge_or_backlink": false,
-   "paid_prices_seen": [],
-   "login_required": null,
-   "captcha": null,
-   "submissions_tested": 12,
-   "submissions_accepted": 10,
-   "listings_verified": 4,
-   "dofollow_seen": 0,
-   "nofollow_seen": 4,
-   "listing_rate": 0.4,
-   "days_to_listing_max": 5,
-   "link_network": false,
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-21"
   },
   {
    "domain": "rankinpublic.xyz",
    "name": "RankInPublic",
    "submit_url": "https://rankinpublic.xyz/auth",
    "verdict": "listed_nofollow",
-   "authority": 52,
+   "authority": 54,
    "free_submission": true,
    "requires_badge_or_backlink": false,
    "paid_prices_seen": [
@@ -461,7 +482,28 @@
    "listing_rate": 1,
    "days_to_listing_max": 2,
    "link_network": false,
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-12-20"
+  },
+  {
+   "domain": "whattheai.tech",
+   "name": "whattheai.tech",
+   "submit_url": "https://whattheai.tech/login",
+   "verdict": "listed_nofollow",
+   "authority": 53,
+   "free_submission": true,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 17,
+   "submissions_accepted": 15,
+   "listings_verified": 5,
+   "dofollow_seen": 0,
+   "nofollow_seen": 5,
+   "listing_rate": 0.33,
+   "days_to_listing_max": 7,
+   "link_network": false,
+   "last_checked": "2026-12-21"
   },
   {
    "domain": "listedstartups.com",
@@ -474,15 +516,15 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 22,
-   "submissions_accepted": 20,
-   "listings_verified": 17,
+   "submissions_tested": 23,
+   "submissions_accepted": 22,
+   "listings_verified": 19,
    "dofollow_seen": 0,
    "nofollow_seen": 5,
-   "listing_rate": 0.85,
+   "listing_rate": 0.86,
    "days_to_listing_max": 0,
    "link_network": false,
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-18"
   },
   {
    "domain": "aicoming.net",
@@ -495,15 +537,15 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 1,
-   "submissions_accepted": 1,
-   "listings_verified": 1,
+   "submissions_tested": 13,
+   "submissions_accepted": 2,
+   "listings_verified": 2,
    "dofollow_seen": 0,
-   "nofollow_seen": 1,
+   "nofollow_seen": 2,
    "listing_rate": 1,
-   "days_to_listing_max": null,
+   "days_to_listing_max": 4,
    "link_network": false,
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-21"
   },
   {
    "domain": "submithunt.com",
@@ -516,7 +558,7 @@
    "paid_prices_seen": [],
    "login_required": true,
    "captcha": true,
-   "submissions_tested": 21,
+   "submissions_tested": 22,
    "submissions_accepted": 11,
    "listings_verified": 2,
    "dofollow_seen": 0,
@@ -524,7 +566,7 @@
    "listing_rate": 0.18,
    "days_to_listing_max": 18,
    "link_network": false,
-   "last_checked": "2026-12-11"
+   "last_checked": "2026-12-19"
   },
   {
    "domain": "hunt0.com",
@@ -573,6 +615,55 @@
    "last_checked": "2026-11-29"
   },
   {
+   "domain": "huntscreens.com",
+   "name": "huntscreens.com",
+   "submit_url": "https://huntscreens.com/submit",
+   "verdict": "listed_nofollow",
+   "authority": 42,
+   "free_submission": true,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [
+    "$0",
+    "$10.00",
+    "$29.00",
+    "$79.00",
+    "$99.00",
+    "$118.00"
+   ],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 22,
+   "submissions_accepted": 22,
+   "listings_verified": 6,
+   "dofollow_seen": 0,
+   "nofollow_seen": 6,
+   "listing_rate": 0.27,
+   "days_to_listing_max": 31,
+   "link_network": false,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "domain": "aitoolsrecap.com",
+   "name": "AIToolsRecap",
+   "submit_url": "https://aitoolsrecap.com/",
+   "verdict": "listed_nofollow",
+   "authority": 39,
+   "free_submission": true,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 1,
+   "listings_verified": 1,
+   "dofollow_seen": 0,
+   "nofollow_seen": 1,
+   "listing_rate": 1,
+   "days_to_listing_max": 4,
+   "link_network": false,
+   "last_checked": "2026-12-21"
+  },
+  {
    "domain": "toolatlas.io",
    "name": "toolatlas.io",
    "submit_url": "https://toolatlas.io/submit/new",
@@ -583,15 +674,15 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 22,
-   "submissions_accepted": 15,
-   "listings_verified": 1,
+   "submissions_tested": 23,
+   "submissions_accepted": 18,
+   "listings_verified": 2,
    "dofollow_seen": 0,
-   "nofollow_seen": 1,
-   "listing_rate": 0.07,
+   "nofollow_seen": 2,
+   "listing_rate": 0.11,
    "days_to_listing_max": 7,
    "link_network": false,
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-21"
   },
   {
    "domain": "thetooldirectory.com",
@@ -604,15 +695,15 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 10,
-   "submissions_accepted": 10,
+   "submissions_tested": 15,
+   "submissions_accepted": 15,
    "listings_verified": 7,
    "dofollow_seen": 0,
    "nofollow_seen": 7,
-   "listing_rate": 0.7,
+   "listing_rate": 0.47,
    "days_to_listing_max": 5,
    "link_network": false,
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-21"
   },
   {
    "domain": "glama.ai",
@@ -625,15 +716,15 @@
    "paid_prices_seen": [],
    "login_required": true,
    "captcha": null,
-   "submissions_tested": 2,
-   "submissions_accepted": 2,
-   "listings_verified": 2,
+   "submissions_tested": 3,
+   "submissions_accepted": 3,
+   "listings_verified": 3,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 1,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-03"
+   "last_checked": "2026-12-15"
   },
   {
    "domain": "brownbook.net",
@@ -667,7 +758,7 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 20,
+   "submissions_tested": 21,
    "submissions_accepted": 18,
    "listings_verified": 1,
    "dofollow_seen": 0,
@@ -675,7 +766,7 @@
    "listing_rate": null,
    "days_to_listing_max": 0,
    "link_network": false,
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-15"
   },
   {
    "domain": "viesearch.com",
@@ -688,15 +779,15 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 26,
-   "submissions_accepted": 24,
+   "submissions_tested": 27,
+   "submissions_accepted": 25,
    "listings_verified": 7,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
-   "listing_rate": 0.29,
+   "listing_rate": 0.28,
    "days_to_listing_max": 7,
    "link_network": false,
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "websitelaunches.com",
@@ -803,15 +894,15 @@
    ],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 24,
-   "submissions_accepted": 20,
-   "listings_verified": 2,
+   "submissions_tested": 25,
+   "submissions_accepted": 22,
+   "listings_verified": 4,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
-   "listing_rate": 0.1,
+   "listing_rate": 0.18,
    "days_to_listing_max": 18,
    "link_network": false,
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "thehackstack.com",
@@ -845,15 +936,36 @@
    "paid_prices_seen": [],
    "login_required": true,
    "captcha": true,
-   "submissions_tested": 10,
-   "submissions_accepted": 10,
-   "listings_verified": 6,
+   "submissions_tested": 12,
+   "submissions_accepted": 12,
+   "listings_verified": 7,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": null,
    "days_to_listing_max": 0,
    "link_network": false,
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-17"
+  },
+  {
+   "domain": "indiehackers.com",
+   "name": "Indie Hackers",
+   "submit_url": "https://indiehackers.com/",
+   "verdict": "listed_rel_unknown",
+   "authority": null,
+   "free_submission": true,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 11,
+   "submissions_accepted": 11,
+   "listings_verified": 6,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": 0.55,
+   "days_to_listing_max": 0,
+   "link_network": false,
+   "last_checked": "2026-12-17"
   },
   {
    "domain": "mcpservers.org",
@@ -866,15 +978,15 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 2,
-   "submissions_accepted": 2,
-   "listings_verified": 2,
+   "submissions_tested": 3,
+   "submissions_accepted": 3,
+   "listings_verified": 3,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 1,
    "days_to_listing_max": 10,
    "link_network": false,
-   "last_checked": "2026-12-03"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "qiita.com",
@@ -896,6 +1008,27 @@
    "days_to_listing_max": null,
    "link_network": false,
    "last_checked": "2026-12-08"
+  },
+  {
+   "domain": "download.cnet.com",
+   "name": "CNET Download.com",
+   "submit_url": "https://download.cnet.com/add-your-software/",
+   "verdict": "accepted_waiting",
+   "authority": 79,
+   "free_submission": true,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 26,
+   "submissions_accepted": 26,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-19"
   },
   {
    "domain": "zipleaf.us",
@@ -1014,14 +1147,14 @@
    "login_required": null,
    "captcha": null,
    "submissions_tested": 21,
-   "submissions_accepted": 18,
+   "submissions_accepted": 19,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-09"
+   "last_checked": "2026-12-19"
   },
   {
    "domain": "toolradar.com",
@@ -1042,49 +1175,7 @@
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-13"
-  },
-  {
-   "domain": "nextbigproduct.com",
-   "name": "Next Big Product",
-   "submit_url": "https://nextbigproduct.com/list-fast",
-   "verdict": "accepted_waiting",
-   "authority": 63,
-   "free_submission": true,
-   "requires_badge_or_backlink": false,
-   "paid_prices_seen": [],
-   "login_required": null,
-   "captcha": null,
-   "submissions_tested": 22,
-   "submissions_accepted": 20,
-   "listings_verified": 0,
-   "dofollow_seen": 0,
-   "nofollow_seen": 0,
-   "listing_rate": 0,
-   "days_to_listing_max": null,
-   "link_network": false,
-   "last_checked": "2026-12-13"
-  },
-  {
-   "domain": "startupbuffer.com",
-   "name": "Startup Buffer",
-   "submit_url": "https://startupbuffer.com/",
-   "verdict": "accepted_waiting",
-   "authority": 63,
-   "free_submission": true,
-   "requires_badge_or_backlink": false,
-   "paid_prices_seen": [],
-   "login_required": null,
-   "captcha": null,
-   "submissions_tested": 2,
-   "submissions_accepted": 2,
-   "listings_verified": 0,
-   "dofollow_seen": 0,
-   "nofollow_seen": 0,
-   "listing_rate": 0,
-   "days_to_listing_max": null,
-   "link_network": false,
-   "last_checked": "2026-11-23"
+   "last_checked": "2026-12-17"
   },
   {
    "domain": "tinystartups.com",
@@ -1139,15 +1230,15 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 2,
-   "submissions_accepted": 1,
+   "submissions_tested": 13,
+   "submissions_accepted": 6,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-11"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "mcpshelf.co",
@@ -1160,36 +1251,15 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 2,
-   "submissions_accepted": 2,
+   "submissions_tested": 3,
+   "submissions_accepted": 3,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-11"
-  },
-  {
-   "domain": "productwatch.io",
-   "name": "productwatch.io",
-   "submit_url": "https://productwatch.io/newsletters",
-   "verdict": "accepted_waiting",
-   "authority": 60,
-   "free_submission": true,
-   "requires_badge_or_backlink": false,
-   "paid_prices_seen": [],
-   "login_required": null,
-   "captcha": null,
-   "submissions_tested": 6,
-   "submissions_accepted": 5,
-   "listings_verified": 0,
-   "dofollow_seen": 0,
-   "nofollow_seen": 0,
-   "listing_rate": 0,
-   "days_to_listing_max": null,
-   "link_network": false,
-   "last_checked": "2026-12-11"
+   "last_checked": "2026-12-15"
   },
   {
    "domain": "seekais.com",
@@ -1202,7 +1272,7 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 1,
+   "submissions_tested": 2,
    "submissions_accepted": 1,
    "listings_verified": 0,
    "dofollow_seen": 0,
@@ -1210,7 +1280,7 @@
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-05"
+   "last_checked": "2026-12-18"
   },
   {
    "domain": "nextpedia.io",
@@ -1224,14 +1294,14 @@
    "login_required": null,
    "captcha": true,
    "submissions_tested": 15,
-   "submissions_accepted": 12,
+   "submissions_accepted": 15,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-18"
   },
   {
    "domain": "libhunt.com",
@@ -1288,15 +1358,15 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 11,
-   "submissions_accepted": 3,
+   "submissions_tested": 13,
+   "submissions_accepted": 8,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-17"
   },
   {
    "domain": "builtbyindies.com",
@@ -1332,15 +1402,15 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 12,
-   "submissions_accepted": 12,
+   "submissions_tested": 14,
+   "submissions_accepted": 14,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
-   "listing_rate": null,
+   "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-16"
   },
   {
    "domain": "launchingnext.com",
@@ -1359,15 +1429,15 @@
    ],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 23,
-   "submissions_accepted": 22,
+   "submissions_tested": 24,
+   "submissions_accepted": 24,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-17"
   },
   {
    "domain": "llmstxt.site",
@@ -1401,15 +1471,15 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 11,
-   "submissions_accepted": 7,
+   "submissions_tested": 14,
+   "submissions_accepted": 13,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "somuch.com",
@@ -1457,30 +1527,6 @@
    "last_checked": "2026-12-01"
   },
   {
-   "domain": "bai.tools",
-   "name": "bai.tools",
-   "submit_url": "https://bai.tools/submit-ai-tools",
-   "verdict": "accepted_waiting",
-   "authority": 49,
-   "free_submission": true,
-   "requires_badge_or_backlink": false,
-   "paid_prices_seen": [
-    "$19",
-    "$29"
-   ],
-   "login_required": true,
-   "captcha": null,
-   "submissions_tested": 10,
-   "submissions_accepted": 9,
-   "listings_verified": 0,
-   "dofollow_seen": 0,
-   "nofollow_seen": 0,
-   "listing_rate": 0,
-   "days_to_listing_max": null,
-   "link_network": false,
-   "last_checked": "2026-12-05"
-  },
-  {
    "domain": "cipinet.com",
    "name": "Cipinet",
    "submit_url": "https://www.cipinet.com/submit.php",
@@ -1494,15 +1540,15 @@
    ],
    "login_required": null,
    "captcha": true,
-   "submissions_tested": 26,
-   "submissions_accepted": 21,
+   "submissions_tested": 28,
+   "submissions_accepted": 23,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-19"
   },
   {
    "domain": "detectortools.ai",
@@ -1515,7 +1561,7 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 9,
+   "submissions_tested": 12,
    "submissions_accepted": 3,
    "listings_verified": 0,
    "dofollow_seen": 0,
@@ -1523,7 +1569,7 @@
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-21"
   },
   {
    "domain": "foundr.ai",
@@ -1536,15 +1582,15 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 12,
-   "submissions_accepted": 9,
+   "submissions_tested": 15,
+   "submissions_accepted": 13,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "pitchwall.co",
@@ -1560,15 +1606,15 @@
    ],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 20,
-   "submissions_accepted": 19,
+   "submissions_tested": 22,
+   "submissions_accepted": 22,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-10"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "startupeurope.net",
@@ -1606,15 +1652,15 @@
    ],
    "login_required": null,
    "captcha": true,
-   "submissions_tested": 11,
-   "submissions_accepted": 11,
+   "submissions_tested": 17,
+   "submissions_accepted": 17,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-21"
   },
   {
    "domain": "allaboutai.com",
@@ -1627,15 +1673,15 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 12,
-   "submissions_accepted": 10,
+   "submissions_tested": 13,
+   "submissions_accepted": 12,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-11"
+   "last_checked": "2026-12-17"
   },
   {
    "domain": "bestaitools.com",
@@ -1648,15 +1694,15 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 12,
-   "submissions_accepted": 7,
+   "submissions_tested": 16,
+   "submissions_accepted": 11,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "listoffreeware.com",
@@ -1690,36 +1736,15 @@
    "paid_prices_seen": [],
    "login_required": true,
    "captcha": null,
-   "submissions_tested": 13,
+   "submissions_tested": 14,
    "submissions_accepted": 11,
-   "listings_verified": 0,
-   "dofollow_seen": 0,
-   "nofollow_seen": 0,
-   "listing_rate": null,
-   "days_to_listing_max": null,
-   "link_network": false,
-   "last_checked": "2026-12-11"
-  },
-  {
-   "domain": "startupstash.com",
-   "name": "Startup Stash",
-   "submit_url": "https://startupstash.com/get-listed/",
-   "verdict": "accepted_waiting",
-   "authority": 48,
-   "free_submission": true,
-   "requires_badge_or_backlink": false,
-   "paid_prices_seen": [],
-   "login_required": null,
-   "captcha": null,
-   "submissions_tested": 18,
-   "submissions_accepted": 4,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-12-14"
   },
   {
    "domain": "whatlaunched.today",
@@ -1732,15 +1757,15 @@
    "paid_prices_seen": [],
    "login_required": true,
    "captcha": null,
-   "submissions_tested": 17,
-   "submissions_accepted": 12,
+   "submissions_tested": 21,
+   "submissions_accepted": 14,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-19"
   },
   {
    "domain": "directory.llmstxt.cloud",
@@ -1755,15 +1780,15 @@
    ],
    "login_required": null,
    "captcha": true,
-   "submissions_tested": 18,
-   "submissions_accepted": 7,
+   "submissions_tested": 26,
+   "submissions_accepted": 22,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "llmstxthub.com",
@@ -1776,15 +1801,15 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 5,
-   "submissions_accepted": 2,
+   "submissions_tested": 6,
+   "submissions_accepted": 1,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-08"
+   "last_checked": "2026-12-18"
   },
   {
    "domain": "thatsmy.ai",
@@ -1801,15 +1826,15 @@
    ],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 12,
-   "submissions_accepted": 10,
+   "submissions_tested": 13,
+   "submissions_accepted": 12,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-11"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "aiai.tools",
@@ -1822,15 +1847,15 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 2,
-   "submissions_accepted": 2,
+   "submissions_tested": 8,
+   "submissions_accepted": 8,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-19"
   },
   {
    "domain": "featuredtool.com",
@@ -1843,15 +1868,15 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 21,
-   "submissions_accepted": 21,
+   "submissions_tested": 22,
+   "submissions_accepted": 22,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "welcome.ai",
@@ -1864,15 +1889,15 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 11,
-   "submissions_accepted": 11,
+   "submissions_tested": 15,
+   "submissions_accepted": 15,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "dirs.cc",
@@ -1885,15 +1910,15 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 21,
-   "submissions_accepted": 19,
+   "submissions_tested": 23,
+   "submissions_accepted": 23,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-19"
   },
   {
    "domain": "aieducator.tools",
@@ -1914,7 +1939,7 @@
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-18"
   },
   {
    "domain": "techpluto.com",
@@ -1927,15 +1952,15 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 1,
-   "submissions_accepted": 1,
+   "submissions_tested": 18,
+   "submissions_accepted": 2,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-18"
   },
   {
    "domain": "a1.gallery",
@@ -1948,64 +1973,15 @@
    "paid_prices_seen": [],
    "login_required": true,
    "captcha": null,
-   "submissions_tested": 23,
-   "submissions_accepted": 21,
+   "submissions_tested": 26,
+   "submissions_accepted": 26,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-13"
-  },
-  {
-   "domain": "guideofaitool.com",
-   "name": "guideofaitool.com",
-   "submit_url": "https://www.guideofaitool.com/submit-ai-tool",
-   "verdict": "accepted_waiting",
-   "authority": 42,
-   "free_submission": true,
-   "requires_badge_or_backlink": false,
-   "paid_prices_seen": [],
-   "login_required": null,
-   "captcha": true,
-   "submissions_tested": 10,
-   "submissions_accepted": 4,
-   "listings_verified": 0,
-   "dofollow_seen": 0,
-   "nofollow_seen": 0,
-   "listing_rate": 0,
-   "days_to_listing_max": null,
-   "link_network": false,
-   "last_checked": "2026-12-09"
-  },
-  {
-   "domain": "huntscreens.com",
-   "name": "huntscreens.com",
-   "submit_url": "https://huntscreens.com/submit",
-   "verdict": "accepted_waiting",
-   "authority": 42,
-   "free_submission": true,
-   "requires_badge_or_backlink": false,
-   "paid_prices_seen": [
-    "$0",
-    "$10.00",
-    "$29.00",
-    "$79.00",
-    "$99.00",
-    "$118.00"
-   ],
-   "login_required": null,
-   "captcha": null,
-   "submissions_tested": 21,
-   "submissions_accepted": 21,
-   "listings_verified": 0,
-   "dofollow_seen": 0,
-   "nofollow_seen": 0,
-   "listing_rate": 0,
-   "days_to_listing_max": null,
-   "link_network": false,
-   "last_checked": "2026-12-11"
+   "last_checked": "2026-12-17"
   },
   {
    "domain": "theainavigator.com",
@@ -2018,15 +1994,15 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 11,
-   "submissions_accepted": 9,
+   "submissions_tested": 12,
+   "submissions_accepted": 11,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-11"
+   "last_checked": "2026-12-17"
   },
   {
    "domain": "thejoai.com",
@@ -2039,7 +2015,7 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": true,
-   "submissions_tested": 10,
+   "submissions_tested": 11,
    "submissions_accepted": 9,
    "listings_verified": 0,
    "dofollow_seen": 0,
@@ -2047,7 +2023,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-11"
+   "last_checked": "2026-12-15"
   },
   {
    "domain": "betapage.co",
@@ -2074,25 +2050,27 @@
    "last_checked": "2026-11-24"
   },
   {
-   "domain": "listedai.co",
-   "name": "listedai.co",
-   "submit_url": "https://www.listedai.co/submit",
+   "domain": "opensourcealternative.to",
+   "name": "opensourcealternative.to",
+   "submit_url": "https://opensourcealternative.to/submit",
    "verdict": "accepted_waiting",
    "authority": 41,
    "free_submission": true,
    "requires_badge_or_backlink": false,
-   "paid_prices_seen": [],
+   "paid_prices_seen": [
+    "$29"
+   ],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 12,
-   "submissions_accepted": 10,
+   "submissions_tested": 1,
+   "submissions_accepted": 1,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-16"
   },
   {
    "domain": "saasboilerplates.com",
@@ -2105,7 +2083,7 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 13,
+   "submissions_tested": 14,
    "submissions_accepted": 2,
    "listings_verified": 0,
    "dofollow_seen": 0,
@@ -2113,7 +2091,7 @@
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-08"
+   "last_checked": "2026-12-19"
   },
   {
    "domain": "library.phygital.plus",
@@ -2127,14 +2105,35 @@
    "login_required": null,
    "captcha": null,
    "submissions_tested": 12,
-   "submissions_accepted": 10,
+   "submissions_accepted": 11,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-18"
+  },
+  {
+   "domain": "rankmyai.com",
+   "name": "RankmyAI",
+   "submit_url": "https://rankmyai.com/",
+   "verdict": "accepted_waiting",
+   "authority": 38,
+   "free_submission": true,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 12,
+   "submissions_accepted": 6,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": 0,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-19"
   },
   {
    "domain": "seekme.ai",
@@ -2147,15 +2146,15 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 11,
-   "submissions_accepted": 4,
+   "submissions_tested": 15,
+   "submissions_accepted": 12,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-18"
   },
   {
    "domain": "aivalley.ai",
@@ -2189,15 +2188,15 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 12,
-   "submissions_accepted": 10,
+   "submissions_tested": 13,
+   "submissions_accepted": 11,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-16"
   },
   {
    "domain": "mylink.org.cn",
@@ -2210,15 +2209,15 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 21,
-   "submissions_accepted": 20,
+   "submissions_tested": 26,
+   "submissions_accepted": 25,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-01"
+   "last_checked": "2026-12-19"
   },
   {
    "domain": "toolnest.ai",
@@ -2231,15 +2230,15 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 11,
-   "submissions_accepted": 11,
+   "submissions_tested": 14,
+   "submissions_accepted": 14,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "aitoolsclub.com",
@@ -2252,15 +2251,36 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 12,
-   "submissions_accepted": 11,
+   "submissions_tested": 13,
+   "submissions_accepted": 13,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-11"
+   "last_checked": "2026-12-20"
+  },
+  {
+   "domain": "fosshunter.com",
+   "name": "fosshunter.com",
+   "submit_url": "https://fosshunter.com/submit",
+   "verdict": "accepted_waiting",
+   "authority": 36,
+   "free_submission": true,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": true,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 1,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": 0,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-17"
   },
   {
    "domain": "ainewshub.org",
@@ -2273,15 +2293,15 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 12,
-   "submissions_accepted": 11,
+   "submissions_tested": 17,
+   "submissions_accepted": 17,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-21"
   },
   {
    "domain": "aitools.xyz",
@@ -2294,15 +2314,36 @@
    "paid_prices_seen": [],
    "login_required": true,
    "captcha": null,
-   "submissions_tested": 12,
-   "submissions_accepted": 5,
+   "submissions_tested": 13,
+   "submissions_accepted": 8,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-20"
+  },
+  {
+   "domain": "every-ai.com",
+   "name": "every-ai.com",
+   "submit_url": "https://every-ai.com/submit",
+   "verdict": "accepted_waiting",
+   "authority": 35,
+   "free_submission": true,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 1,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": 0,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-21"
   },
   {
    "domain": "faceless.directory",
@@ -2315,15 +2356,15 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 12,
+   "submissions_tested": 13,
    "submissions_accepted": 11,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
-   "listing_rate": 0,
+   "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-11"
+   "last_checked": "2026-12-19"
   },
   {
    "domain": "9sites.net",
@@ -2347,27 +2388,6 @@
    "last_checked": "2026-12-13"
   },
   {
-   "domain": "aitophub.com",
-   "name": "The Best Catalog of AI Tools, SaaS, Apps",
-   "submit_url": "https://aitophub.com/",
-   "verdict": "accepted_waiting",
-   "authority": 33,
-   "free_submission": true,
-   "requires_badge_or_backlink": false,
-   "paid_prices_seen": [],
-   "login_required": null,
-   "captcha": null,
-   "submissions_tested": 4,
-   "submissions_accepted": 4,
-   "listings_verified": 0,
-   "dofollow_seen": 0,
-   "nofollow_seen": 0,
-   "listing_rate": 0,
-   "days_to_listing_max": null,
-   "link_network": false,
-   "last_checked": "2026-11-17"
-  },
-  {
    "domain": "vidu-studio.com",
    "name": "vidu-studio.com",
    "submit_url": "https://vidu-studio.com/submit-a-tool/",
@@ -2378,15 +2398,36 @@
    "paid_prices_seen": [],
    "login_required": true,
    "captcha": null,
-   "submissions_tested": 10,
-   "submissions_accepted": 10,
+   "submissions_tested": 11,
+   "submissions_accepted": 11,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-11"
+   "last_checked": "2026-12-20"
+  },
+  {
+   "domain": "10words.io",
+   "name": "10Words",
+   "submit_url": "https://10words.io/",
+   "verdict": "accepted_waiting",
+   "authority": 31,
+   "free_submission": true,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": true,
+   "captcha": null,
+   "submissions_tested": 23,
+   "submissions_accepted": 23,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "aioftheday.com",
@@ -2414,6 +2455,27 @@
    "last_checked": "2026-12-12"
   },
   {
+   "domain": "lachief.io",
+   "name": "lachief.io",
+   "submit_url": "https://lachief.io/",
+   "verdict": "accepted_waiting",
+   "authority": 31,
+   "free_submission": true,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 12,
+   "submissions_accepted": 8,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": 0,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-18"
+  },
+  {
    "domain": "navtools.ai",
    "name": "navtools.ai",
    "submit_url": "https://navtools.ai/submit",
@@ -2436,28 +2498,49 @@
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-18"
   },
   {
-   "domain": "10words.io",
-   "name": "10Words",
-   "submit_url": "https://10words.io/",
+   "domain": "resource.fyi",
+   "name": "Resource.fyi",
+   "submit_url": "https://resource.fyi/",
+   "verdict": "accepted_waiting",
+   "authority": 31,
+   "free_submission": true,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 15,
+   "submissions_accepted": 14,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": 0,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-19"
+  },
+  {
+   "domain": "fastpedia.io",
+   "name": "fastpedia.io",
+   "submit_url": "https://fastpedia.io/login",
    "verdict": "accepted_waiting",
    "authority": 30,
    "free_submission": true,
    "requires_badge_or_backlink": false,
    "paid_prices_seen": [],
-   "login_required": true,
+   "login_required": null,
    "captcha": null,
-   "submissions_tested": 20,
-   "submissions_accepted": 20,
+   "submissions_tested": 1,
+   "submissions_accepted": 1,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
-   "listing_rate": null,
+   "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-11"
+   "last_checked": "2026-12-21"
   },
   {
    "domain": "tools-ai.online",
@@ -2478,7 +2561,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-14"
   },
   {
    "domain": "toolscout.ai",
@@ -2491,7 +2574,7 @@
    "paid_prices_seen": [],
    "login_required": true,
    "captcha": null,
-   "submissions_tested": 4,
+   "submissions_tested": 5,
    "submissions_accepted": 3,
    "listings_verified": 0,
    "dofollow_seen": 0,
@@ -2499,7 +2582,7 @@
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-09"
+   "last_checked": "2026-12-15"
   },
   {
    "domain": "yourfirst.app",
@@ -2607,27 +2690,6 @@
    "last_checked": "2026-12-13"
   },
   {
-   "domain": "indiehackers.com",
-   "name": "Indie Hackers",
-   "submit_url": "https://indiehackers.com/",
-   "verdict": "accepted_waiting",
-   "authority": null,
-   "free_submission": true,
-   "requires_badge_or_backlink": false,
-   "paid_prices_seen": [],
-   "login_required": null,
-   "captcha": null,
-   "submissions_tested": 6,
-   "submissions_accepted": 5,
-   "listings_verified": 0,
-   "dofollow_seen": 0,
-   "nofollow_seen": 0,
-   "listing_rate": 0,
-   "days_to_listing_max": null,
-   "link_network": false,
-   "last_checked": "2026-12-12"
-  },
-  {
    "domain": "mcp.directory",
    "name": "mcp.directory",
    "submit_url": "https://mcp.directory/",
@@ -2638,15 +2700,15 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 2,
-   "submissions_accepted": 2,
+   "submissions_tested": 3,
+   "submissions_accepted": 3,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-11-23"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "producthunt.com",
@@ -3360,29 +3422,6 @@
    "last_checked": "2026-11-07"
   },
   {
-   "domain": "magicbox.tools",
-   "name": "magicbox.tools",
-   "submit_url": "https://magicbox.tools/",
-   "verdict": "free_needs_badge",
-   "authority": 62,
-   "free_submission": false,
-   "requires_badge_or_backlink": true,
-   "paid_prices_seen": [
-    "$15.9"
-   ],
-   "login_required": null,
-   "captcha": null,
-   "submissions_tested": 1,
-   "submissions_accepted": 0,
-   "listings_verified": 0,
-   "dofollow_seen": 0,
-   "nofollow_seen": 0,
-   "listing_rate": null,
-   "days_to_listing_max": null,
-   "link_network": false,
-   "last_checked": "2026-10-11"
-  },
-  {
    "domain": "openhunts.com",
    "name": "O OpenHunts",
    "submit_url": "https://openhunts.com/sign-in",
@@ -3477,7 +3516,7 @@
    "submit_url": "https://pickapps.org/submit",
    "verdict": "free_needs_badge",
    "authority": 60,
-   "free_submission": "badge_required",
+   "free_submission": false,
    "requires_badge_or_backlink": true,
    "paid_prices_seen": [],
    "login_required": null,
@@ -3490,7 +3529,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-11-18"
+   "last_checked": "2026-12-16"
   },
   {
    "domain": "postmake.io",
@@ -3743,31 +3782,6 @@
    "days_to_listing_max": null,
    "link_network": false,
    "last_checked": "2026-12-05"
-  },
-  {
-   "domain": "whatsthebigdata.com",
-   "name": "whatsthebigdata.com",
-   "submit_url": "https://whatsthebigdata.com/submit-new-ai-tool/",
-   "verdict": "free_needs_badge",
-   "authority": 56,
-   "free_submission": false,
-   "requires_badge_or_backlink": true,
-   "paid_prices_seen": [
-    "$100",
-    "$599",
-    "$799"
-   ],
-   "login_required": null,
-   "captcha": null,
-   "submissions_tested": 1,
-   "submissions_accepted": 0,
-   "listings_verified": 0,
-   "dofollow_seen": 0,
-   "nofollow_seen": 0,
-   "listing_rate": null,
-   "days_to_listing_max": null,
-   "link_network": false,
-   "last_checked": "2026-10-17"
   },
   {
    "domain": "launchvault.dev",
@@ -4199,6 +4213,32 @@
    "days_to_listing_max": null,
    "link_network": false,
    "last_checked": "2026-10-11"
+  },
+  {
+   "domain": "opensourcealternatives.to",
+   "name": "opensourcealternatives.to",
+   "submit_url": "https://www.opensourcealternatives.to/submit",
+   "verdict": "free_needs_badge",
+   "authority": 49,
+   "free_submission": "badge_required",
+   "requires_badge_or_backlink": true,
+   "paid_prices_seen": [
+    "$0",
+    "$99",
+    "$299",
+    "$699"
+   ],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-16"
   },
   {
    "domain": "productlistdir.com",
@@ -4646,6 +4686,32 @@
    "last_checked": "2026-11-29"
   },
   {
+   "domain": "aijourney.so",
+   "name": "aijourney.so",
+   "submit_url": "https://aijourney.so/submit-guest-post",
+   "verdict": "free_needs_badge",
+   "authority": 38,
+   "free_submission": "badge_required",
+   "requires_badge_or_backlink": true,
+   "paid_prices_seen": [
+    "$0",
+    "$29",
+    "$39",
+    "$99"
+   ],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 0,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-20"
+  },
+  {
    "domain": "aiwizard.ai",
    "name": "AI Wizard",
    "submit_url": "https://www.aiwizard.ai/auth/login",
@@ -4707,6 +4773,34 @@
    "days_to_listing_max": null,
    "link_network": false,
    "last_checked": "2026-10-11"
+  },
+  {
+   "domain": "realtest.org",
+   "name": "realtest.org",
+   "submit_url": "https://realtest.org/submit/",
+   "verdict": "free_needs_badge",
+   "authority": 31,
+   "free_submission": "badge_required",
+   "requires_badge_or_backlink": true,
+   "paid_prices_seen": [
+    "$4.90",
+    "$4.99",
+    "$9",
+    "$12.90",
+    "$34.90",
+    "$69"
+   ],
+   "login_required": true,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-21"
   },
   {
    "domain": "101aitools.com",
@@ -4844,11 +4938,9 @@
    "authority": 75,
    "free_submission": false,
    "requires_badge_or_backlink": false,
-   "paid_prices_seen": [
-    "$12"
-   ],
+   "paid_prices_seen": [],
    "login_required": null,
-   "captcha": true,
+   "captcha": null,
    "submissions_tested": 1,
    "submissions_accepted": 0,
    "listings_verified": 0,
@@ -4857,23 +4949,23 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-10-16"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "boingboing.net",
    "name": "Boing Boing",
-   "submit_url": "https://boingboing.net/2021/07/16/add-10000-new-premium-commercial-ready-fonts-to-your-design-work-for-under-30.html",
+   "submit_url": "https://boingboing.net/2010/07/30/submit-to-the-submit.html",
    "verdict": "paid_only",
    "authority": 72,
    "free_submission": false,
    "requires_badge_or_backlink": false,
    "paid_prices_seen": [
-    "$10",
-    "$20",
-    "$29.99",
-    "$30",
-    "$39",
-    "$59"
+    "$15",
+    "$26",
+    "$36",
+    "$39.99",
+    "$79",
+    "$349"
    ],
    "login_required": null,
    "captcha": null,
@@ -4885,7 +4977,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-11-20"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "gptdemo.net",
@@ -4908,28 +5000,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-11-20"
-  },
-  {
-   "domain": "toolify.ai",
-   "name": "Toolify",
-   "submit_url": "https://toolify.ai/",
-   "verdict": "paid_only",
-   "authority": 72,
-   "free_submission": false,
-   "requires_badge_or_backlink": false,
-   "paid_prices_seen": [],
-   "login_required": null,
-   "captcha": null,
-   "submissions_tested": 1,
-   "submissions_accepted": 0,
-   "listings_verified": 0,
-   "dofollow_seen": 0,
-   "nofollow_seen": 0,
-   "listing_rate": null,
-   "days_to_listing_max": null,
-   "link_network": false,
-   "last_checked": "2026-10-11"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "crozdesk.com",
@@ -4955,13 +5026,14 @@
   {
    "domain": "aitools.inc",
    "name": "aitools.inc",
-   "submit_url": "https://aitools.inc/submit",
+   "submit_url": "https://aitools.inc/",
    "verdict": "paid_only",
    "authority": 70,
    "free_submission": false,
    "requires_badge_or_backlink": false,
    "paid_prices_seen": [
-    "$0",
+    "$10",
+    "$20",
     "$129"
    ],
    "login_required": null,
@@ -4974,7 +5046,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-10-25"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "dessign.net",
@@ -4986,7 +5058,8 @@
    "requires_badge_or_backlink": false,
    "paid_prices_seen": [
     "$69",
-    "$129",
+    "$99",
+    "$199",
     "$399",
     "$799"
    ],
@@ -5000,7 +5073,51 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-10-17"
+   "last_checked": "2026-12-20"
+  },
+  {
+   "domain": "toolify.ai",
+   "name": "Toolify",
+   "submit_url": "https://www.toolify.ai/submit",
+   "verdict": "paid_only",
+   "authority": 69,
+   "free_submission": false,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-20"
+  },
+  {
+   "domain": "serchen.com",
+   "name": "Serchen",
+   "submit_url": "https://www.serchen.com/get-listed",
+   "verdict": "paid_only",
+   "authority": 68,
+   "free_submission": false,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [
+    "$49.95"
+   ],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-17"
   },
   {
    "domain": "abilogic.com",
@@ -5011,8 +5128,10 @@
    "free_submission": false,
    "requires_badge_or_backlink": false,
    "paid_prices_seen": [
+    "$15.95",
     "$19.95",
     "$24.95",
+    "$26.95",
     "$32.95"
    ],
    "login_required": null,
@@ -5025,7 +5144,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-11-20"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "financesonline.com",
@@ -5049,6 +5168,29 @@
    "last_checked": "2026-12-05"
   },
   {
+   "domain": "toolsfine.com",
+   "name": "toolsfine.com",
+   "submit_url": "https://toolsfine.com/submit-ai-tools-or-product",
+   "verdict": "paid_only",
+   "authority": 66,
+   "free_submission": false,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [
+    "$16"
+   ],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-20"
+  },
+  {
    "domain": "alivedirectory.com",
    "name": "Alive Directory",
    "submit_url": "https://alivedirectory.com/",
@@ -5068,29 +5210,6 @@
    "days_to_listing_max": null,
    "link_network": false,
    "last_checked": "2026-11-22"
-  },
-  {
-   "domain": "cssdesignawards.com",
-   "name": "Css Design Awards",
-   "submit_url": "https://cssdesignawards.com/submit",
-   "verdict": "paid_only",
-   "authority": 65,
-   "free_submission": false,
-   "requires_badge_or_backlink": false,
-   "paid_prices_seen": [
-    "$50"
-   ],
-   "login_required": null,
-   "captcha": null,
-   "submissions_tested": 0,
-   "submissions_accepted": 0,
-   "listings_verified": 0,
-   "dofollow_seen": 0,
-   "nofollow_seen": 0,
-   "listing_rate": null,
-   "days_to_listing_max": null,
-   "link_network": false,
-   "last_checked": "2026-11-20"
   },
   {
    "domain": "csswinner.com",
@@ -5113,30 +5232,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-11-20"
-  },
-  {
-   "domain": "toolsfine.com",
-   "name": "toolsfine.com",
-   "submit_url": "https://toolsfine.com/submit-ai-tools-or-product",
-   "verdict": "paid_only",
-   "authority": 65,
-   "free_submission": false,
-   "requires_badge_or_backlink": false,
-   "paid_prices_seen": [
-    "$16"
-   ],
-   "login_required": null,
-   "captcha": null,
-   "submissions_tested": 1,
-   "submissions_accepted": 0,
-   "listings_verified": 0,
-   "dofollow_seen": 0,
-   "nofollow_seen": 0,
-   "listing_rate": null,
-   "days_to_listing_max": null,
-   "link_network": false,
-   "last_checked": "2026-10-12"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "earlylore.com",
@@ -5160,57 +5256,11 @@
    "last_checked": "2026-11-23"
   },
   {
-   "domain": "maxibestof.one",
-   "name": "MaxieBestOf",
-   "submit_url": "https://maxibestof.one/submit",
-   "verdict": "paid_only",
-   "authority": 63,
-   "free_submission": false,
-   "requires_badge_or_backlink": false,
-   "paid_prices_seen": [
-    "$9"
-   ],
-   "login_required": null,
-   "captcha": null,
-   "submissions_tested": 14,
-   "submissions_accepted": 0,
-   "listings_verified": 0,
-   "dofollow_seen": 0,
-   "nofollow_seen": 0,
-   "listing_rate": null,
-   "days_to_listing_max": null,
-   "link_network": false,
-   "last_checked": "2026-10-29"
-  },
-  {
-   "domain": "startupspotlight.co",
-   "name": "Startup Spotlight",
-   "submit_url": "https://startupspotlight.co/submit",
-   "verdict": "paid_only",
-   "authority": 63,
-   "free_submission": false,
-   "requires_badge_or_backlink": false,
-   "paid_prices_seen": [
-    "$29"
-   ],
-   "login_required": null,
-   "captcha": null,
-   "submissions_tested": 0,
-   "submissions_accepted": 0,
-   "listings_verified": 0,
-   "dofollow_seen": 0,
-   "nofollow_seen": 0,
-   "listing_rate": null,
-   "days_to_listing_max": null,
-   "link_network": false,
-   "last_checked": "2026-11-20"
-  },
-  {
    "domain": "stork.ai",
    "name": "stork.ai",
    "submit_url": "https://www.stork.ai/submit",
    "verdict": "paid_only",
-   "authority": 63,
+   "authority": 64,
    "free_submission": false,
    "requires_badge_or_backlink": false,
    "paid_prices_seen": [
@@ -5226,7 +5276,30 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-11-03"
+   "last_checked": "2026-12-20"
+  },
+  {
+   "domain": "maxibestof.one",
+   "name": "MaxieBestOf",
+   "submit_url": "https://maxibestof.one/submit",
+   "verdict": "paid_only",
+   "authority": 63,
+   "free_submission": false,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [
+    "$9"
+   ],
+   "login_required": null,
+   "captcha": true,
+   "submissions_tested": 21,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-17"
   },
   {
    "domain": "bestdirectories.org",
@@ -5278,6 +5351,27 @@
    "last_checked": "2026-11-03"
   },
   {
+   "domain": "startups.fm",
+   "name": "Startups.fm",
+   "submit_url": "https://startups.fm/submit",
+   "verdict": "paid_only",
+   "authority": 62,
+   "free_submission": false,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-20"
+  },
+  {
    "domain": "tap4.ai",
    "name": "tap4.ai",
    "submit_url": "https://tap4.ai/submit/",
@@ -5296,7 +5390,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-10-12"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "aiwith.me",
@@ -5307,9 +5401,7 @@
    "free_submission": false,
    "requires_badge_or_backlink": false,
    "paid_prices_seen": [
-    "$19",
     "$26",
-    "$29",
     "$39"
    ],
    "login_required": null,
@@ -5322,7 +5414,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-10-13"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "bestfreeaiwebsites.com",
@@ -5345,28 +5437,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-11-20"
-  },
-  {
-   "domain": "startups.fm",
-   "name": "Startups.fm",
-   "submit_url": "https://startups.fm/submit",
-   "verdict": "paid_only",
-   "authority": 60,
-   "free_submission": false,
-   "requires_badge_or_backlink": false,
-   "paid_prices_seen": [],
-   "login_required": null,
-   "captcha": null,
-   "submissions_tested": 1,
-   "submissions_accepted": 0,
-   "listings_verified": 0,
-   "dofollow_seen": 0,
-   "nofollow_seen": 0,
-   "listing_rate": null,
-   "days_to_listing_max": null,
-   "link_network": false,
-   "last_checked": "2026-10-21"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "woy.ai",
@@ -5388,6 +5459,34 @@
    "days_to_listing_max": null,
    "link_network": false,
    "last_checked": "2026-12-05"
+  },
+  {
+   "domain": "microlaunch.net",
+   "name": "Micro Launch",
+   "submit_url": "https://microlaunch.net/premium",
+   "verdict": "paid_only",
+   "authority": 59,
+   "free_submission": false,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [
+    "$39",
+    "$49",
+    "$79",
+    "$99",
+    "$149",
+    "$199"
+   ],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "aigregator.com",
@@ -5415,15 +5514,43 @@
    "last_checked": "2026-11-29"
   },
   {
-   "domain": "microlaunch.net",
-   "name": "Micro Launch",
-   "submit_url": "https://microlaunch.net/",
+   "domain": "aitoolly.com",
+   "name": "aitoolly.com",
+   "submit_url": "https://aitoolly.com/submit",
    "verdict": "paid_only",
    "authority": 58,
    "free_submission": false,
    "requires_badge_or_backlink": false,
    "paid_prices_seen": [
-    "$39"
+    "$29.99",
+    "$49.99",
+    "$69.99"
+   ],
+   "login_required": null,
+   "captcha": true,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-20"
+  },
+  {
+   "domain": "tooldirectory.ai",
+   "name": "tooldirectory.ai",
+   "submit_url": "https://tooldirectory.ai/submit-tool",
+   "verdict": "paid_only",
+   "authority": 58,
+   "free_submission": false,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [
+    "$9.99",
+    "$150",
+    "$200",
+    "$300"
    ],
    "login_required": null,
    "captcha": null,
@@ -5435,7 +5562,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-10-11"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "webguruawards.com",
@@ -5460,7 +5587,31 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-11-20"
+   "last_checked": "2026-12-20"
+  },
+  {
+   "domain": "whatsthebigdata.com",
+   "name": "whatsthebigdata.com",
+   "submit_url": "https://whatsthebigdata.com/submit-new-ai-tool/",
+   "verdict": "paid_only",
+   "authority": 58,
+   "free_submission": false,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [
+    "$599",
+    "$799"
+   ],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "aiparabellum.com",
@@ -5489,29 +5640,6 @@
    "days_to_listing_max": null,
    "link_network": false,
    "last_checked": "2026-11-18"
-  },
-  {
-   "domain": "aitoolly.com",
-   "name": "aitoolly.com",
-   "submit_url": "https://aitoolly.com/",
-   "verdict": "paid_only",
-   "authority": 57,
-   "free_submission": false,
-   "requires_badge_or_backlink": false,
-   "paid_prices_seen": [
-    "$29.99"
-   ],
-   "login_required": null,
-   "captcha": null,
-   "submissions_tested": 1,
-   "submissions_accepted": 0,
-   "listings_verified": 0,
-   "dofollow_seen": 0,
-   "nofollow_seen": 0,
-   "listing_rate": null,
-   "days_to_listing_max": null,
-   "link_network": false,
-   "last_checked": "2026-10-10"
   },
   {
    "domain": "bestaito.com",
@@ -5583,29 +5711,6 @@
    "last_checked": "2026-12-02"
   },
   {
-   "domain": "submissionwebdirectory.com",
-   "name": "Submission Web Directory",
-   "submit_url": "https://www.submissionwebdirectory.com/submit.php",
-   "verdict": "paid_only",
-   "authority": 55,
-   "free_submission": false,
-   "requires_badge_or_backlink": false,
-   "paid_prices_seen": [
-    "$6.49"
-   ],
-   "login_required": null,
-   "captcha": null,
-   "submissions_tested": 0,
-   "submissions_accepted": 0,
-   "listings_verified": 0,
-   "dofollow_seen": 0,
-   "nofollow_seen": 0,
-   "listing_rate": null,
-   "days_to_listing_max": null,
-   "link_network": false,
-   "last_checked": "2026-11-20"
-  },
-  {
    "domain": "topai.tools",
    "name": "Top AI tools",
    "submit_url": "https://topai.tools/submit",
@@ -5632,16 +5737,17 @@
   {
    "domain": "tyy.ai",
    "name": "tyy.ai",
-   "submit_url": "https://tyy.ai/",
+   "submit_url": "https://tyy.ai/submit/",
    "verdict": "paid_only",
    "authority": 55,
    "free_submission": false,
    "requires_badge_or_backlink": false,
    "paid_prices_seen": [
-    "$12"
+    "$12",
+    "$79"
    ],
    "login_required": null,
-   "captcha": null,
+   "captcha": true,
    "submissions_tested": 1,
    "submissions_accepted": 0,
    "listings_verified": 0,
@@ -5650,7 +5756,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-10-11"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "aitoptools.com",
@@ -5675,7 +5781,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-10-13"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "csslight.com",
@@ -5696,7 +5802,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-10-21"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "aiagentstore.ai",
@@ -5742,7 +5848,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-10-11"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "aixploria.com",
@@ -5791,7 +5897,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-11-20"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "powerusers.ai",
@@ -5831,7 +5937,7 @@
    ],
    "login_required": true,
    "captcha": null,
-   "submissions_tested": 2,
+   "submissions_tested": 3,
    "submissions_accepted": 0,
    "listings_verified": 0,
    "dofollow_seen": 0,
@@ -5839,7 +5945,30 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-11-18"
+   "last_checked": "2026-12-16"
+  },
+  {
+   "domain": "submissionwebdirectory.com",
+   "name": "Submission Web Directory",
+   "submit_url": "https://www.submissionwebdirectory.com/submit.php",
+   "verdict": "paid_only",
+   "authority": 53,
+   "free_submission": false,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [
+    "$6.49"
+   ],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 0,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "trendingaitools.com",
@@ -5891,30 +6020,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-10-15"
-  },
-  {
-   "domain": "bunity.com",
-   "name": "Bunity",
-   "submit_url": "https://www.bunity.com/add-your-business",
-   "verdict": "paid_only",
-   "authority": 52,
-   "free_submission": false,
-   "requires_badge_or_backlink": false,
-   "paid_prices_seen": [
-    "$3"
-   ],
-   "login_required": null,
-   "captcha": true,
-   "submissions_tested": 1,
-   "submissions_accepted": 0,
-   "listings_verified": 0,
-   "dofollow_seen": 0,
-   "nofollow_seen": 0,
-   "listing_rate": null,
-   "days_to_listing_max": null,
-   "link_network": false,
-   "last_checked": "2026-10-20"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "positioniseverything.net",
@@ -5945,6 +6051,52 @@
    "last_checked": "2026-11-22"
   },
   {
+   "domain": "aitoolhouse.gumroad.com",
+   "name": "AI Toolhouse",
+   "submit_url": "https://aitoolhouse.gumroad.com/l/submit-tool",
+   "verdict": "paid_only",
+   "authority": 51,
+   "free_submission": false,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [
+    "$80"
+   ],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 0,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-20"
+  },
+  {
+   "domain": "bunity.com",
+   "name": "Bunity",
+   "submit_url": "https://www.bunity.com/add-your-business",
+   "verdict": "paid_only",
+   "authority": 51,
+   "free_submission": false,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [
+    "$3"
+   ],
+   "login_required": null,
+   "captcha": true,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-20"
+  },
+  {
    "domain": "directoryworld.net",
    "name": "Directory World",
    "submit_url": "https://directoryworld.net/",
@@ -5968,12 +6120,16 @@
   {
    "domain": "opentools.ai",
    "name": "opentools.ai",
-   "submit_url": "https://opentools.ai/",
+   "submit_url": "https://opentools.ai/launch",
    "verdict": "paid_only",
    "authority": 51,
    "free_submission": false,
    "requires_badge_or_backlink": false,
-   "paid_prices_seen": [],
+   "paid_prices_seen": [
+    "$199",
+    "$498",
+    "$499"
+   ],
    "login_required": null,
    "captcha": null,
    "submissions_tested": 1,
@@ -5984,7 +6140,30 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-10-11"
+   "last_checked": "2026-12-20"
+  },
+  {
+   "domain": "aitoolmate.com",
+   "name": "AI Tool Mate",
+   "submit_url": "https://aitoolmate.com/submit/",
+   "verdict": "paid_only",
+   "authority": 50,
+   "free_submission": false,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [
+    "$9"
+   ],
+   "login_required": null,
+   "captcha": true,
+   "submissions_tested": 0,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "cssnectar.com",
@@ -6009,6 +6188,32 @@
    "days_to_listing_max": null,
    "link_network": false,
    "last_checked": "2026-12-03"
+  },
+  {
+   "domain": "nextbigwhat.com",
+   "name": "NextBigWhat",
+   "submit_url": "https://nextbigwhat.com/",
+   "verdict": "paid_only",
+   "authority": 50,
+   "free_submission": false,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [
+    "$39",
+    "$79",
+    "$149",
+    "$249"
+   ],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 0,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "siteefy.com",
@@ -6064,29 +6269,6 @@
    "last_checked": "2026-11-29"
   },
   {
-   "domain": "aitoolhouse.gumroad.com",
-   "name": "AI Toolhouse",
-   "submit_url": "https://aitoolhouse.gumroad.com/l/submit-tool",
-   "verdict": "paid_only",
-   "authority": 49,
-   "free_submission": false,
-   "requires_badge_or_backlink": false,
-   "paid_prices_seen": [
-    "$80"
-   ],
-   "login_required": null,
-   "captcha": null,
-   "submissions_tested": 0,
-   "submissions_accepted": 0,
-   "listings_verified": 0,
-   "dofollow_seen": 0,
-   "nofollow_seen": 0,
-   "listing_rate": null,
-   "days_to_listing_max": null,
-   "link_network": false,
-   "last_checked": "2026-11-20"
-  },
-  {
    "domain": "creati.ai",
    "name": "creati.ai",
    "submit_url": "https://creati.ai/submit-ai/submit-your-ai/",
@@ -6112,6 +6294,34 @@
    "days_to_listing_max": null,
    "link_network": false,
    "last_checked": "2026-11-29"
+  },
+  {
+   "domain": "nimb.com",
+   "name": "nimb.com",
+   "submit_url": "https://nimb.com/",
+   "verdict": "paid_only",
+   "authority": 49,
+   "free_submission": false,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [
+    "$15",
+    "$20",
+    "$23.95",
+    "$50",
+    "$200",
+    "$287.40"
+   ],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 0,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "toolbit.ai",
@@ -6183,30 +6393,6 @@
    "last_checked": "2026-12-05"
   },
   {
-   "domain": "apps400.com",
-   "name": "Apps 400",
-   "submit_url": "https://apps400.com/submit-your-application-for-review",
-   "verdict": "paid_only",
-   "authority": 47,
-   "free_submission": false,
-   "requires_badge_or_backlink": false,
-   "paid_prices_seen": [
-    "$49",
-    "$349"
-   ],
-   "login_required": null,
-   "captcha": null,
-   "submissions_tested": 0,
-   "submissions_accepted": 0,
-   "listings_verified": 0,
-   "dofollow_seen": 0,
-   "nofollow_seen": 0,
-   "listing_rate": null,
-   "days_to_listing_max": null,
-   "link_network": false,
-   "last_checked": "2026-11-20"
-  },
-  {
    "domain": "aigo.tools",
    "name": "AIGO.tools",
    "submit_url": "https://aigo.tools/submit",
@@ -6228,7 +6414,52 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-11-20"
+   "last_checked": "2026-12-20"
+  },
+  {
+   "domain": "alltopstartups.com",
+   "name": "Alltopstartups.com",
+   "submit_url": "https://alltopstartups.com/submit-startup/",
+   "verdict": "paid_only",
+   "authority": 46,
+   "free_submission": false,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-20"
+  },
+  {
+   "domain": "apps400.com",
+   "name": "Apps 400",
+   "submit_url": "https://apps400.com/submit-your-application-for-review",
+   "verdict": "paid_only",
+   "authority": 46,
+   "free_submission": false,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [
+    "$49",
+    "$349"
+   ],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 0,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "builtatlightspeed.com",
@@ -6251,7 +6482,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-10-24"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "hunted.space",
@@ -6295,7 +6526,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-10-24"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "toolnav.ai",
@@ -6364,27 +6595,6 @@
    "last_checked": "2026-12-07"
   },
   {
-   "domain": "alltopstartups.com",
-   "name": "Alltopstartups.com",
-   "submit_url": "https://alltopstartups.com/submit-startup/",
-   "verdict": "paid_only",
-   "authority": 45,
-   "free_submission": false,
-   "requires_badge_or_backlink": false,
-   "paid_prices_seen": [],
-   "login_required": null,
-   "captcha": null,
-   "submissions_tested": 1,
-   "submissions_accepted": 0,
-   "listings_verified": 0,
-   "dofollow_seen": 0,
-   "nofollow_seen": 0,
-   "listing_rate": null,
-   "days_to_listing_max": null,
-   "link_network": false,
-   "last_checked": "2026-10-24"
-  },
-  {
    "domain": "submitdirs.com",
    "name": "SubmitDirs",
    "submit_url": "https://submitdirs.com/auth/login",
@@ -6430,7 +6640,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-11-20"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "startupdope.com",
@@ -6455,76 +6665,6 @@
    "days_to_listing_max": null,
    "link_network": false,
    "last_checked": "2026-11-21"
-  },
-  {
-   "domain": "startupguys.net",
-   "name": "Startupguys.net",
-   "submit_url": "https://www.startupguys.net/submit-startup/",
-   "verdict": "paid_only",
-   "authority": 44,
-   "free_submission": false,
-   "requires_badge_or_backlink": false,
-   "paid_prices_seen": [
-    "$49",
-    "$49.00",
-    "$99",
-    "$99.00",
-    "$349",
-    "$349.00"
-   ],
-   "login_required": null,
-   "captcha": null,
-   "submissions_tested": 0,
-   "submissions_accepted": 0,
-   "listings_verified": 0,
-   "dofollow_seen": 0,
-   "nofollow_seen": 0,
-   "listing_rate": null,
-   "days_to_listing_max": null,
-   "link_network": false,
-   "last_checked": "2026-11-20"
-  },
-  {
-   "domain": "toolio.ai",
-   "name": "toolio.ai",
-   "submit_url": "https://toolio.ai/submit",
-   "verdict": "paid_only",
-   "authority": 44,
-   "free_submission": false,
-   "requires_badge_or_backlink": false,
-   "paid_prices_seen": [],
-   "login_required": null,
-   "captcha": null,
-   "submissions_tested": 1,
-   "submissions_accepted": 0,
-   "listings_verified": 0,
-   "dofollow_seen": 0,
-   "nofollow_seen": 0,
-   "listing_rate": null,
-   "days_to_listing_max": null,
-   "link_network": false,
-   "last_checked": "2026-10-18"
-  },
-  {
-   "domain": "toolspedia.io",
-   "name": "ToolsPedia",
-   "submit_url": "https://toolspedia.io/",
-   "verdict": "paid_only",
-   "authority": 44,
-   "free_submission": false,
-   "requires_badge_or_backlink": false,
-   "paid_prices_seen": [],
-   "login_required": null,
-   "captcha": true,
-   "submissions_tested": 1,
-   "submissions_accepted": 0,
-   "listings_verified": 0,
-   "dofollow_seen": 0,
-   "nofollow_seen": 0,
-   "listing_rate": null,
-   "days_to_listing_max": null,
-   "link_network": false,
-   "last_checked": "2026-10-25"
   },
   {
    "domain": "aitechfy.com",
@@ -6553,6 +6693,55 @@
    "last_checked": "2026-11-21"
   },
   {
+   "domain": "snapmunk.com",
+   "name": "SnapMunk",
+   "submit_url": "https://www.snapmunk.com/newsletters/",
+   "verdict": "paid_only",
+   "authority": 43,
+   "free_submission": false,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-19"
+  },
+  {
+   "domain": "startupguys.net",
+   "name": "Startupguys.net",
+   "submit_url": "https://www.startupguys.net/submit-startup/",
+   "verdict": "paid_only",
+   "authority": 43,
+   "free_submission": false,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [
+    "$49",
+    "$49.00",
+    "$99",
+    "$99.00",
+    "$349",
+    "$349.00"
+   ],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 0,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-20"
+  },
+  {
    "domain": "tapscape.com",
    "name": "Tapscape",
    "submit_url": "https://www.tapscape.com/submit-app-review/",
@@ -6573,7 +6762,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-11-20"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "thataicollection.com",
@@ -6600,6 +6789,30 @@
    "last_checked": "2026-12-07"
   },
   {
+   "domain": "theaisurf.com",
+   "name": "theaisurf.com",
+   "submit_url": "https://theaisurf.com/pricing-plan/",
+   "verdict": "paid_only",
+   "authority": 43,
+   "free_submission": false,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [
+    "$49",
+    "$99"
+   ],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 0,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-20"
+  },
+  {
    "domain": "tipseason.com",
    "name": "tipseason.com/ai-tools",
    "submit_url": "https://www.tipseason.com/ai-tools/submit",
@@ -6623,6 +6836,50 @@
    "days_to_listing_max": null,
    "link_network": false,
    "last_checked": "2026-11-29"
+  },
+  {
+   "domain": "toolio.ai",
+   "name": "toolio.ai",
+   "submit_url": "https://toolio.ai/submit",
+   "verdict": "paid_only",
+   "authority": 43,
+   "free_submission": false,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-20"
+  },
+  {
+   "domain": "toptool.app",
+   "name": "toptool.app/en",
+   "submit_url": "https://www.toptool.app/en/submit",
+   "verdict": "paid_only",
+   "authority": 43,
+   "free_submission": false,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [
+    "$29.99"
+   ],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 0,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "bestofai.io",
@@ -6693,7 +6950,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-10-11"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "popularaitools.ai",
@@ -6738,6 +6995,32 @@
    "last_checked": "2026-11-20"
   },
   {
+   "domain": "aiforeveryone.org",
+   "name": "aiforeveryone.org",
+   "submit_url": "https://aiforeveryone.org/",
+   "verdict": "paid_only",
+   "authority": 40,
+   "free_submission": false,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [
+    "$70",
+    "$80",
+    "$90",
+    "$120"
+   ],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 0,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-20"
+  },
+  {
    "domain": "goldpenguin.org",
    "name": "goldpenguin.org",
    "submit_url": "https://goldpenguin.org/submit-product/",
@@ -6759,58 +7042,6 @@
    "days_to_listing_max": null,
    "link_network": false,
    "last_checked": "2026-11-29"
-  },
-  {
-   "domain": "startups.snapmunk.com",
-   "name": "Snapmunk",
-   "submit_url": "https://startups.snapmunk.com/join",
-   "verdict": "paid_only",
-   "authority": 40,
-   "free_submission": false,
-   "requires_badge_or_backlink": false,
-   "paid_prices_seen": [
-    "$19.99",
-    "$39.99",
-    "$200.00",
-    "$400.00"
-   ],
-   "login_required": null,
-   "captcha": true,
-   "submissions_tested": 0,
-   "submissions_accepted": 0,
-   "listings_verified": 0,
-   "dofollow_seen": 0,
-   "nofollow_seen": 0,
-   "listing_rate": null,
-   "days_to_listing_max": null,
-   "link_network": false,
-   "last_checked": "2026-11-20"
-  },
-  {
-   "domain": "tooldirectory.ai",
-   "name": "tooldirectory.ai",
-   "submit_url": "https://tooldirectory.ai/submit-tool",
-   "verdict": "paid_only",
-   "authority": 40,
-   "free_submission": false,
-   "requires_badge_or_backlink": false,
-   "paid_prices_seen": [
-    "$9.99",
-    "$150",
-    "$200",
-    "$300"
-   ],
-   "login_required": null,
-   "captcha": null,
-   "submissions_tested": 1,
-   "submissions_accepted": 0,
-   "listings_verified": 0,
-   "dofollow_seen": 0,
-   "nofollow_seen": 0,
-   "listing_rate": null,
-   "days_to_listing_max": null,
-   "link_network": false,
-   "last_checked": "2026-10-19"
   },
   {
    "domain": "aiaccountingapps.com",
@@ -6857,17 +7088,17 @@
    "last_checked": "2026-11-13"
   },
   {
-   "domain": "nocodefounders.com",
-   "name": "NoCodeFounders",
-   "submit_url": "https://www.nocodefounders.com/list-your-tool",
+   "domain": "eliteai.tools",
+   "name": "eliteai.tools",
+   "submit_url": "https://eliteai.tools/tool/submit-new-tool",
    "verdict": "paid_only",
    "authority": 39,
    "free_submission": false,
    "requires_badge_or_backlink": false,
    "paid_prices_seen": [
-    "$1",
-    "$500",
-    "$1500"
+    "$10",
+    "$19",
+    "$49"
    ],
    "login_required": null,
    "captcha": null,
@@ -6879,7 +7110,33 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-11-20"
+   "last_checked": "2026-12-20"
+  },
+  {
+   "domain": "startups.snapmunk.com",
+   "name": "Snapmunk",
+   "submit_url": "https://startups.snapmunk.com/join",
+   "verdict": "paid_only",
+   "authority": 39,
+   "free_submission": false,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [
+    "$19.99",
+    "$39.99",
+    "$200.00",
+    "$400.00"
+   ],
+   "login_required": null,
+   "captcha": true,
+   "submissions_tested": 0,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "toolcenter.ai",
@@ -6931,6 +7188,31 @@
    "last_checked": "2026-11-13"
   },
   {
+   "domain": "appscribed.com",
+   "name": "appscribed.com",
+   "submit_url": "https://appscribed.com/submit-ai-tool/",
+   "verdict": "paid_only",
+   "authority": 38,
+   "free_submission": false,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [
+    "$49",
+    "$99",
+    "$199"
+   ],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 0,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-20"
+  },
+  {
    "domain": "somi.ai",
    "name": "somi.ai",
    "submit_url": "https://somi.ai/login",
@@ -6973,7 +7255,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-10-23"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "aiapps.com",
@@ -7106,6 +7388,33 @@
    "last_checked": "2026-11-21"
   },
   {
+   "domain": "findmyaitool.com",
+   "name": "Find My AI Tool",
+   "submit_url": "https://findmyaitool.com/submit-tool",
+   "verdict": "paid_only",
+   "authority": 36,
+   "free_submission": false,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [
+    "$79.99",
+    "$99.99",
+    "$149.99",
+    "$499.99",
+    "$999.99"
+   ],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 0,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-20"
+  },
+  {
    "domain": "itirupati.com",
    "name": "itirupati.com/ai-tools-apps",
    "submit_url": "https://itirupati.com/submit-your-app-tool/",
@@ -7127,7 +7436,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-10-22"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "simplifyaitools.com",
@@ -7138,12 +7447,12 @@
    "free_submission": false,
    "requires_badge_or_backlink": false,
    "paid_prices_seen": [
+    "$9.90",
     "$11",
     "$16",
     "$26",
     "$27",
-    "$53",
-    "$64"
+    "$53"
    ],
    "login_required": null,
    "captcha": null,
@@ -7155,7 +7464,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-11-20"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "toolkitly.com",
@@ -7223,7 +7532,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-10-26"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "perchance-ai.net",
@@ -7271,40 +7580,18 @@
    "last_checked": "2026-12-05"
   },
   {
-   "domain": "welovewp.com",
-   "name": "We <3 Wordpress",
-   "submit_url": "https://welovewp.com/submit/",
-   "verdict": "paid_only",
-   "authority": 35,
-   "free_submission": false,
-   "requires_badge_or_backlink": false,
-   "paid_prices_seen": [
-    "$10",
-    "$29",
-    "$69"
-   ],
-   "login_required": null,
-   "captcha": null,
-   "submissions_tested": 0,
-   "submissions_accepted": 0,
-   "listings_verified": 0,
-   "dofollow_seen": 0,
-   "nofollow_seen": 0,
-   "listing_rate": null,
-   "days_to_listing_max": null,
-   "link_network": false,
-   "last_checked": "2026-11-20"
-  },
-  {
-   "domain": "flattrendz.com",
-   "name": "Flat Trendz",
-   "submit_url": "https://flattrendz.com/submit-a-site/",
+   "domain": "admiretheweb.com",
+   "name": "Admire The Web",
+   "submit_url": "https://admiretheweb.com/submit/",
    "verdict": "paid_only",
    "authority": 34,
    "free_submission": false,
    "requires_badge_or_backlink": false,
    "paid_prices_seen": [
-    "$10"
+    "$5",
+    "$15",
+    "$100",
+    "$150"
    ],
    "login_required": null,
    "captcha": null,
@@ -7316,7 +7603,74 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-11-20"
+   "last_checked": "2026-12-20"
+  },
+  {
+   "domain": "infrabase.ai",
+   "name": "infrabase.ai",
+   "submit_url": "https://infrabase.ai/submit",
+   "verdict": "paid_only",
+   "authority": 34,
+   "free_submission": false,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [
+    "$49"
+   ],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 0,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-20"
+  },
+  {
+   "domain": "toollist.ai",
+   "name": "toollist.ai",
+   "submit_url": "https://toollist.ai/v4/submit-url",
+   "verdict": "paid_only",
+   "authority": 34,
+   "free_submission": false,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [
+    "$29"
+   ],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 0,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-20"
+  },
+  {
+   "domain": "webcurate.co",
+   "name": "W WebCurate",
+   "submit_url": "https://webcurate.co/",
+   "verdict": "paid_only",
+   "authority": 34,
+   "free_submission": false,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-17"
   },
   {
    "domain": "aicenter.ai",
@@ -7341,21 +7695,23 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-10-23"
+   "last_checked": "2026-12-20"
   },
   {
-   "domain": "appsmirror.com",
-   "name": "Apps Mirror",
-   "submit_url": "https://appsmirror.com/submit-your-app-for-review",
+   "domain": "aitools.sh",
+   "name": "aitools.sh",
+   "submit_url": "https://aitools.sh/submit-a-tool/",
    "verdict": "paid_only",
    "authority": 33,
    "free_submission": false,
    "requires_badge_or_backlink": false,
    "paid_prices_seen": [
-    "$249"
+    "$10",
+    "$29",
+    "$149"
    ],
    "login_required": null,
-   "captcha": null,
+   "captcha": true,
    "submissions_tested": 1,
    "submissions_accepted": 0,
    "listings_verified": 0,
@@ -7364,7 +7720,31 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-10-27"
+   "last_checked": "2026-12-21"
+  },
+  {
+   "domain": "aitoolsone.com",
+   "name": "aitoolsone.com",
+   "submit_url": "https://aitoolsone.com/submit-ai-tool/",
+   "verdict": "paid_only",
+   "authority": 33,
+   "free_submission": false,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [
+    "$44.99",
+    "$89.99"
+   ],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 0,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "awesomeaitools.com",
@@ -7388,20 +7768,40 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-11-20"
+   "last_checked": "2026-12-20"
   },
   {
-   "domain": "toollist.ai",
-   "name": "toollist.ai",
-   "submit_url": "https://toollist.ai/v4/submit",
+   "domain": "seohubdirectory.com",
+   "name": "seohubdirectory.com",
+   "submit_url": "https://seohubdirectory.com/add-my-site/",
+   "verdict": "paid_only",
+   "authority": 33,
+   "free_submission": false,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-19"
+  },
+  {
+   "domain": "toolai.io",
+   "name": "ToolAI.io",
+   "submit_url": "https://www.toolai.io/submit/tool",
    "verdict": "paid_only",
    "authority": 33,
    "free_submission": false,
    "requires_badge_or_backlink": false,
    "paid_prices_seen": [
-    "$29",
-    "$99",
-    "$199"
+    "$49",
+    "$99"
    ],
    "login_required": null,
    "captcha": null,
@@ -7413,7 +7813,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-11-20"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "free.theresanaiforthat.com",
@@ -7443,29 +7843,6 @@
    "last_checked": "2026-11-29"
   },
   {
-   "domain": "infrabase.ai",
-   "name": "infrabase.ai",
-   "submit_url": "https://infrabase.ai/submit",
-   "verdict": "paid_only",
-   "authority": 32,
-   "free_submission": false,
-   "requires_badge_or_backlink": false,
-   "paid_prices_seen": [
-    "$49"
-   ],
-   "login_required": null,
-   "captcha": null,
-   "submissions_tested": 0,
-   "submissions_accepted": 0,
-   "listings_verified": 0,
-   "dofollow_seen": 0,
-   "nofollow_seen": 0,
-   "listing_rate": null,
-   "days_to_listing_max": null,
-   "link_network": false,
-   "last_checked": "2026-11-20"
-  },
-  {
    "domain": "submitjuice.com",
    "name": "Submit Juice",
    "submit_url": "https://www.submitjuice.com/",
@@ -7491,21 +7868,21 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-10-28"
+   "last_checked": "2026-12-20"
   },
   {
-   "domain": "admiretheweb.com",
-   "name": "Admire The Web",
-   "submit_url": "https://admiretheweb.com/submit/",
+   "domain": "1000.tools",
+   "name": "1000 Tools",
+   "submit_url": "https://1000.tools/launch",
    "verdict": "paid_only",
    "authority": 31,
    "free_submission": false,
    "requires_badge_or_backlink": false,
    "paid_prices_seen": [
-    "$5",
-    "$15",
-    "$100",
-    "$150"
+    "$499",
+    "$500",
+    "$599",
+    "$999"
    ],
    "login_required": null,
    "captcha": null,
@@ -7517,30 +7894,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-11-20"
-  },
-  {
-   "domain": "appiod.com",
-   "name": "Appoid",
-   "submit_url": "https://appiod.com/submit-app-for-review/",
-   "verdict": "paid_only",
-   "authority": 31,
-   "free_submission": false,
-   "requires_badge_or_backlink": false,
-   "paid_prices_seen": [
-    "$249"
-   ],
-   "login_required": null,
-   "captcha": null,
-   "submissions_tested": 0,
-   "submissions_accepted": 0,
-   "listings_verified": 0,
-   "dofollow_seen": 0,
-   "nofollow_seen": 0,
-   "listing_rate": null,
-   "days_to_listing_max": null,
-   "link_network": false,
-   "last_checked": "2026-11-20"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "atozaitools.com",
@@ -7647,15 +8001,15 @@
    "last_checked": "2026-11-24"
   },
   {
-   "domain": "gptacademy.co",
-   "name": "gptacademy.co",
-   "submit_url": "https://www.gptacademy.co/submit",
+   "domain": "hdrobots.com",
+   "name": "hdrobots.com",
+   "submit_url": "https://hdrobots.com/submit-ai-tool",
    "verdict": "paid_only",
    "authority": 30,
    "free_submission": false,
    "requires_badge_or_backlink": false,
    "paid_prices_seen": [
-    "$7.99"
+    "$9"
    ],
    "login_required": null,
    "captcha": null,
@@ -7667,7 +8021,33 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-11-20"
+   "last_checked": "2026-12-20"
+  },
+  {
+   "domain": "lizspire.com",
+   "name": "lizspire.com",
+   "submit_url": "https://lizspire.com/2026/08/17/submit-a-claim-function-and-you-can-tune-in-to-straight-back-within-this-72-times/",
+   "verdict": "paid_only",
+   "authority": 30,
+   "free_submission": false,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [
+    "$1",
+    "$5",
+    "$10",
+    "$25"
+   ],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 0,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "newaiforyou.com",
@@ -7678,8 +8058,10 @@
    "free_submission": false,
    "requires_badge_or_backlink": false,
    "paid_prices_seen": [
+    "$9",
     "$9.9",
-    "$29"
+    "$29",
+    "$99"
    ],
    "login_required": null,
    "captcha": null,
@@ -7691,7 +8073,30 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-10-23"
+   "last_checked": "2026-12-20"
+  },
+  {
+   "domain": "appsmirror.com",
+   "name": "Apps Mirror",
+   "submit_url": "https://appsmirror.com/submit-your-app-for-review",
+   "verdict": "paid_only",
+   "authority": 29,
+   "free_submission": false,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [
+    "$249"
+   ],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-10-27"
   },
   {
    "domain": "aitoolswiki.com",
@@ -7818,15 +8223,36 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 9,
-   "submissions_accepted": 7,
+   "submissions_tested": 11,
+   "submissions_accepted": 8,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-11-20"
+   "last_checked": "2026-12-20"
+  },
+  {
+   "domain": "nextbigproduct.com",
+   "name": "Next Big Product",
+   "submit_url": "https://nextbigproduct.com/list-fast",
+   "verdict": "never_seen_live",
+   "authority": 63,
+   "free_submission": true,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 23,
+   "submissions_accepted": 21,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": 0,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-16"
   },
   {
    "domain": "devhunt.org",
@@ -7861,7 +8287,9 @@
     "$0",
     "$19",
     "$25",
-    "$39"
+    "$39",
+    "$49",
+    "$99"
    ],
    "login_required": null,
    "captcha": null,
@@ -7873,7 +8301,7 @@
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-10-25"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "aitoolsmarketer.com",
@@ -7931,15 +8359,39 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 16,
-   "submissions_accepted": 15,
+   "submissions_tested": 18,
+   "submissions_accepted": 16,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-04"
+   "last_checked": "2026-12-18"
+  },
+  {
+   "domain": "bai.tools",
+   "name": "bai.tools",
+   "submit_url": "https://bai.tools/submit-ai-tools",
+   "verdict": "never_seen_live",
+   "authority": 49,
+   "free_submission": true,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [
+    "$19",
+    "$29"
+   ],
+   "login_required": true,
+   "captcha": null,
+   "submissions_tested": 10,
+   "submissions_accepted": 9,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": 0,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-05"
   },
   {
    "domain": "beingguru.com",
@@ -7952,15 +8404,15 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 22,
-   "submissions_accepted": 22,
+   "submissions_tested": 25,
+   "submissions_accepted": 25,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-11"
+   "last_checked": "2026-12-18"
   },
   {
    "domain": "getlatka.com",
@@ -7973,7 +8425,7 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 9,
+   "submissions_tested": 10,
    "submissions_accepted": 8,
    "listings_verified": 0,
    "dofollow_seen": 0,
@@ -7981,7 +8433,7 @@
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-11-21"
+   "last_checked": "2026-12-17"
   },
   {
    "domain": "insidr.ai",
@@ -8003,6 +8455,27 @@
    "days_to_listing_max": null,
    "link_network": false,
    "last_checked": "2026-12-12"
+  },
+  {
+   "domain": "startupstash.com",
+   "name": "Startup Stash",
+   "submit_url": "https://startupstash.com/get-listed/",
+   "verdict": "never_seen_live",
+   "authority": 48,
+   "free_submission": true,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 18,
+   "submissions_accepted": 4,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": 0,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-11-30"
   },
   {
    "domain": "findstack.com",
@@ -8028,6 +8501,48 @@
    "last_checked": "2026-11-16"
   },
   {
+   "domain": "guideofaitool.com",
+   "name": "guideofaitool.com",
+   "submit_url": "https://www.guideofaitool.com/submit-ai-tool",
+   "verdict": "never_seen_live",
+   "authority": 42,
+   "free_submission": true,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": true,
+   "submissions_tested": 10,
+   "submissions_accepted": 4,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": 0,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-09"
+  },
+  {
+   "domain": "listedai.co",
+   "name": "listedai.co",
+   "submit_url": "https://www.listedai.co/submit",
+   "verdict": "never_seen_live",
+   "authority": 41,
+   "free_submission": true,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 17,
+   "submissions_accepted": 16,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": 0,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-21"
+  },
+  {
    "domain": "10015.io",
    "name": "1 10015 Tools",
    "submit_url": "https://10015.io/product-finder/submit",
@@ -8041,15 +8556,15 @@
    ],
    "login_required": true,
    "captcha": null,
-   "submissions_tested": 22,
-   "submissions_accepted": 17,
+   "submissions_tested": 25,
+   "submissions_accepted": 18,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-19"
   },
   {
    "domain": "ebool.com",
@@ -8066,7 +8581,7 @@
    ],
    "login_required": true,
    "captcha": true,
-   "submissions_tested": 23,
+   "submissions_tested": 24,
    "submissions_accepted": 12,
    "listings_verified": 0,
    "dofollow_seen": 0,
@@ -8074,7 +8589,7 @@
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-19"
   },
   {
    "domain": "toools.design",
@@ -8087,15 +8602,15 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 18,
-   "submissions_accepted": 15,
+   "submissions_tested": 21,
+   "submissions_accepted": 18,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-11"
+   "last_checked": "2026-12-18"
   },
   {
    "domain": "alphadigits.com",
@@ -8108,7 +8623,7 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 19,
+   "submissions_tested": 20,
    "submissions_accepted": 16,
    "listings_verified": 0,
    "dofollow_seen": 0,
@@ -8116,7 +8631,7 @@
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-02"
+   "last_checked": "2026-12-19"
   },
   {
    "domain": "nextool.ai",
@@ -8160,7 +8675,7 @@
    ],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 15,
+   "submissions_tested": 16,
    "submissions_accepted": 4,
    "listings_verified": 0,
    "dofollow_seen": 0,
@@ -8168,7 +8683,7 @@
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-11-21"
+   "last_checked": "2026-12-19"
   },
   {
    "domain": "thetoolbus.ai",
@@ -8181,15 +8696,15 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 21,
-   "submissions_accepted": 21,
+   "submissions_tested": 22,
+   "submissions_accepted": 22,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-15"
   },
   {
    "domain": "fivetaco.com",
@@ -8223,15 +8738,36 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 21,
-   "submissions_accepted": 20,
+   "submissions_tested": 24,
+   "submissions_accepted": 23,
    "listings_verified": 0,
    "dofollow_seen": 0,
    "nofollow_seen": 0,
    "listing_rate": 0,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-19"
+  },
+  {
+   "domain": "aitophub.com",
+   "name": "The Best Catalog of AI Tools, SaaS, Apps",
+   "submit_url": "https://aitophub.com/",
+   "verdict": "never_seen_live",
+   "authority": 33,
+   "free_submission": true,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 7,
+   "submissions_accepted": 7,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": 0,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-18"
   },
   {
    "domain": "cloudfindr.co",
@@ -8253,6 +8789,69 @@
    "days_to_listing_max": null,
    "link_network": false,
    "last_checked": "2026-12-11"
+  },
+  {
+   "domain": "afthemes.com",
+   "name": "AF Themes",
+   "submit_url": "https://afthemes.com/",
+   "verdict": "not_accepted",
+   "authority": 92,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-17"
+  },
+  {
+   "domain": "provenexpert.com",
+   "name": "ProvenExpert",
+   "submit_url": "https://www.provenexpert.com/en-gb/launch/",
+   "verdict": "not_accepted",
+   "authority": 89,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-20"
+  },
+  {
+   "domain": "featuredcustomers.com",
+   "name": "Featured Customers",
+   "submit_url": "https://featuredcustomers.com/",
+   "verdict": "not_accepted",
+   "authority": 76,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-17"
   },
   {
    "domain": "addyp.com",
@@ -8286,7 +8885,7 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 10,
+   "submissions_tested": 11,
    "submissions_accepted": 0,
    "listings_verified": 0,
    "dofollow_seen": 0,
@@ -8294,7 +8893,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-19"
   },
   {
    "domain": "freelistingindia.in",
@@ -8402,9 +9001,9 @@
    "last_checked": "2026-11-22"
   },
   {
-   "domain": "saasworthy.com",
-   "name": "SaaSworthy",
-   "submit_url": "https://www.saasworthy.com/list",
+   "domain": "majorgeeks.com",
+   "name": "MajorGeeks",
+   "submit_url": "https://www.majorgeeks.com/",
    "verdict": "not_accepted",
    "authority": 68,
    "free_submission": null,
@@ -8420,7 +9019,28 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-10"
+   "last_checked": "2026-12-20"
+  },
+  {
+   "domain": "saasworthy.com",
+   "name": "SaaSworthy",
+   "submit_url": "https://www.saasworthy.com/list",
+   "verdict": "not_accepted",
+   "authority": 68,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 2,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "softwaresuggest.com",
@@ -8457,7 +9077,7 @@
    "requires_badge_or_backlink": false,
    "paid_prices_seen": [],
    "login_required": null,
-   "captcha": null,
+   "captcha": true,
    "submissions_tested": 1,
    "submissions_accepted": 0,
    "listings_verified": 0,
@@ -8466,7 +9086,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-10-11"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "startupxplore.com",
@@ -8502,7 +9122,7 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 1,
+   "submissions_tested": 2,
    "submissions_accepted": 0,
    "listings_verified": 0,
    "dofollow_seen": 0,
@@ -8510,7 +9130,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-18"
   },
   {
    "domain": "biztobiz.org",
@@ -8568,7 +9188,7 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 3,
+   "submissions_tested": 4,
    "submissions_accepted": 0,
    "listings_verified": 0,
    "dofollow_seen": 0,
@@ -8576,7 +9196,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-10"
+   "last_checked": "2026-12-18"
   },
   {
    "domain": "techreviewer.co",
@@ -8642,11 +9262,74 @@
    "last_checked": "2026-11-03"
   },
   {
+   "domain": "bizbangboom.com",
+   "name": "BizBangBoom",
+   "submit_url": "https://bizbangboom.com/",
+   "verdict": "not_accepted",
+   "authority": 60,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-19"
+  },
+  {
+   "domain": "code.market",
+   "name": "code.market",
+   "submit_url": "https://code.market/newsletter",
+   "verdict": "not_accepted",
+   "authority": 60,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-19"
+  },
+  {
+   "domain": "macupdate.com",
+   "name": "MacUpdate",
+   "submit_url": "https://macupdate.com/",
+   "verdict": "not_accepted",
+   "authority": 60,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": true,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-21"
+  },
+  {
    "domain": "publicapis.dev",
    "name": "Public APIs",
    "submit_url": "https://publicapis.dev/",
    "verdict": "not_accepted",
-   "authority": 61,
+   "authority": 60,
    "free_submission": true,
    "requires_badge_or_backlink": false,
    "paid_prices_seen": [],
@@ -8660,7 +9343,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-10-21"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "saasaitools.com",
@@ -8791,7 +9474,49 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-11"
+   "last_checked": "2026-12-17"
+  },
+  {
+   "domain": "stackshare.io",
+   "name": "Stackshare",
+   "submit_url": "https://stackshare.io/postgresql",
+   "verdict": "not_accepted",
+   "authority": 58,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-19"
+  },
+  {
+   "domain": "uniquethis.com",
+   "name": "UniqueThis",
+   "submit_url": "https://uniquethis.com/",
+   "verdict": "not_accepted",
+   "authority": 58,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-18"
   },
   {
    "domain": "indiepa.ge",
@@ -8813,6 +9538,27 @@
    "days_to_listing_max": null,
    "link_network": false,
    "last_checked": "2026-11-23"
+  },
+  {
+   "domain": "marsx.dev",
+   "name": "marsx.dev",
+   "submit_url": "https://marsx.dev/",
+   "verdict": "not_accepted",
+   "authority": 57,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-17"
   },
   {
    "domain": "aitoolsnetwork.com",
@@ -8855,6 +9601,34 @@
    "days_to_listing_max": null,
    "link_network": false,
    "last_checked": "2026-12-07"
+  },
+  {
+   "domain": "techdirectory.io",
+   "name": "TechDirectory",
+   "submit_url": "https://www.techdirectory.io/get-listed",
+   "verdict": "not_accepted",
+   "authority": 56,
+   "free_submission": true,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [
+    "$1",
+    "$49",
+    "$99",
+    "$129",
+    "$139",
+    "$449"
+   ],
+   "login_required": null,
+   "captcha": true,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-21"
   },
   {
    "domain": "topfreeaitools.com",
@@ -8986,6 +9760,32 @@
    "last_checked": "2026-11-23"
   },
   {
+   "domain": "bestofai.com",
+   "name": "Best of AI",
+   "submit_url": "https://bestofai.com/new-tools",
+   "verdict": "not_accepted",
+   "authority": 53,
+   "free_submission": true,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [
+    "$0.99",
+    "$99",
+    "$400",
+    "$800"
+   ],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-21"
+  },
+  {
    "domain": "theee.ai",
    "name": "theee.ai",
    "submit_url": "https://theee.ai/",
@@ -9026,27 +9826,6 @@
    "days_to_listing_max": null,
    "link_network": false,
    "last_checked": "2026-11-30"
-  },
-  {
-   "domain": "allgpts.co",
-   "name": "allgpts.co",
-   "submit_url": "https://allgpts.co/",
-   "verdict": "not_accepted",
-   "authority": 52,
-   "free_submission": null,
-   "requires_badge_or_backlink": false,
-   "paid_prices_seen": [],
-   "login_required": null,
-   "captcha": null,
-   "submissions_tested": 3,
-   "submissions_accepted": 0,
-   "listings_verified": 0,
-   "dofollow_seen": 0,
-   "nofollow_seen": 0,
-   "listing_rate": null,
-   "days_to_listing_max": null,
-   "link_network": false,
-   "last_checked": "2026-10-13"
   },
   {
    "domain": "startupranking.com",
@@ -9091,6 +9870,27 @@
    "last_checked": "2026-12-05"
   },
   {
+   "domain": "indiehackerstacks.com",
+   "name": "indiehackerstacks.com",
+   "submit_url": "https://indiehackerstacks.com/newsletter",
+   "verdict": "not_accepted",
+   "authority": 51,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-14"
+  },
+  {
    "domain": "osssoftware.org",
    "name": "OSSsoftware.org",
    "submit_url": "https://osssoftware.org/",
@@ -9110,6 +9910,27 @@
    "days_to_listing_max": null,
    "link_network": false,
    "last_checked": "2026-11-23"
+  },
+  {
+   "domain": "scoutforge.net",
+   "name": "scoutforge.net",
+   "submit_url": "https://scoutforge.net/app-register",
+   "verdict": "not_accepted",
+   "authority": 50,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-17"
   },
   {
    "domain": "aitools.lol",
@@ -9133,6 +9954,69 @@
    "last_checked": "2026-12-08"
   },
   {
+   "domain": "business-software.com",
+   "name": "Business-Software.com",
+   "submit_url": "https://www.business-software.com/add-your-product/",
+   "verdict": "not_accepted",
+   "authority": 49,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-17"
+  },
+  {
+   "domain": "joinsecret.com",
+   "name": "Join Secret",
+   "submit_url": "https://joinsecret.com/",
+   "verdict": "not_accepted",
+   "authority": 49,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-17"
+  },
+  {
+   "domain": "linkdr.com",
+   "name": "linkdr.com",
+   "submit_url": "https://linkdr.com/",
+   "verdict": "not_accepted",
+   "authority": 49,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-19"
+  },
+  {
    "domain": "mogudh.com",
    "name": "mogudh.com",
    "submit_url": "https://www.mogudh.com/submit",
@@ -9152,6 +10036,48 @@
    "days_to_listing_max": null,
    "link_network": false,
    "last_checked": "2026-12-14"
+  },
+  {
+   "domain": "provider.softwarereviews.com",
+   "name": "Software Review",
+   "submit_url": "https://provider.softwarereviews.com/",
+   "verdict": "not_accepted",
+   "authority": 49,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-17"
+  },
+  {
+   "domain": "feedough.com",
+   "name": "Feedough",
+   "submit_url": "https://www.feedough.com/newsletter-generator/",
+   "verdict": "not_accepted",
+   "authority": 48,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-19"
   },
   {
    "domain": "promoteproject.com",
@@ -9175,6 +10101,48 @@
    "last_checked": "2026-11-03"
   },
   {
+   "domain": "akama.com",
+   "name": "Akama",
+   "submit_url": "https://akama.com/",
+   "verdict": "not_accepted",
+   "authority": 47,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-19"
+  },
+  {
+   "domain": "gpt4demo.com",
+   "name": "gpt4demo.com",
+   "submit_url": "https://gpt4demo.com/",
+   "verdict": "not_accepted",
+   "authority": 47,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-17"
+  },
+  {
    "domain": "tulimoa.com",
    "name": "Tulimoa",
    "submit_url": "https://tulimoa.com/submit",
@@ -9194,6 +10162,69 @@
    "days_to_listing_max": null,
    "link_network": false,
    "last_checked": "2026-11-22"
+  },
+  {
+   "domain": "orynth.dev",
+   "name": "orynth.dev",
+   "submit_url": "https://www.orynth.dev/",
+   "verdict": "not_accepted",
+   "authority": 46,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-19"
+  },
+  {
+   "domain": "similarsitesearch.com",
+   "name": "Similar Site Search",
+   "submit_url": "https://similarsitesearch.com/",
+   "verdict": "not_accepted",
+   "authority": 46,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-19"
+  },
+  {
+   "domain": "swovo.com",
+   "name": "swovo.com",
+   "submit_url": "https://swovo.com/",
+   "verdict": "not_accepted",
+   "authority": 46,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-19"
   },
   {
    "domain": "vibecafe.ai",
@@ -9238,6 +10269,27 @@
    "last_checked": "2026-11-23"
   },
   {
+   "domain": "buzzmatic.net",
+   "name": "buzzmatic.net",
+   "submit_url": "https://buzzmatic.net/",
+   "verdict": "not_accepted",
+   "authority": 45,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-19"
+  },
+  {
    "domain": "supertools.therundown.ai",
    "name": "supertools.therundown.ai",
    "submit_url": "https://supertools.therundown.ai/",
@@ -9256,7 +10308,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-17"
   },
   {
    "domain": "openfuture.ai",
@@ -9290,7 +10342,7 @@
    "paid_prices_seen": [],
    "login_required": true,
    "captcha": null,
-   "submissions_tested": 2,
+   "submissions_tested": 3,
    "submissions_accepted": 0,
    "listings_verified": 0,
    "dofollow_seen": 0,
@@ -9298,7 +10350,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-03"
+   "last_checked": "2026-12-19"
   },
   {
    "domain": "aitoolmall.com",
@@ -9385,6 +10437,69 @@
    "last_checked": "2026-12-05"
   },
   {
+   "domain": "ailternative.com",
+   "name": "ailternative.com",
+   "submit_url": "https://ailternative.com/",
+   "verdict": "not_accepted",
+   "authority": 40,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-17"
+  },
+  {
+   "domain": "genai.works",
+   "name": "genai.works/applications",
+   "submit_url": "https://genai.works/",
+   "verdict": "not_accepted",
+   "authority": 40,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-17"
+  },
+  {
+   "domain": "cuspera.com",
+   "name": "Cuspera",
+   "submit_url": "https://cuspera.com/",
+   "verdict": "not_accepted",
+   "authority": 39,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-17"
+  },
+  {
    "domain": "growthjunkie.com",
    "name": "Growth Junkie",
    "submit_url": "https://growthjunkie.com/register/",
@@ -9395,7 +10510,7 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": true,
-   "submissions_tested": 22,
+   "submissions_tested": 23,
    "submissions_accepted": 0,
    "listings_verified": 0,
    "dofollow_seen": 0,
@@ -9403,7 +10518,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "aitoolfor.org",
@@ -9424,7 +10539,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-06"
+   "last_checked": "2026-12-14"
   },
   {
    "domain": "indiegoodies.com",
@@ -9448,6 +10563,69 @@
    "last_checked": "2026-11-23"
   },
   {
+   "domain": "moge.ai",
+   "name": "moge.ai",
+   "submit_url": "https://moge.ai/",
+   "verdict": "not_accepted",
+   "authority": 38,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-17"
+  },
+  {
+   "domain": "thenextaitool.com",
+   "name": "The Next AI Tool",
+   "submit_url": "https://thenextaitool.com/",
+   "verdict": "not_accepted",
+   "authority": 38,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-17"
+  },
+  {
+   "domain": "appvita.com",
+   "name": "AppVita",
+   "submit_url": "https://appvita.com/",
+   "verdict": "not_accepted",
+   "authority": 37,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-17"
+  },
+  {
    "domain": "freeaitool.ai",
    "name": "freeaitool.ai",
    "submit_url": "https://freeaitool.ai/new",
@@ -9469,14 +10647,17 @@
    "last_checked": "2026-11-24"
   },
   {
-   "domain": "aibucket.io",
-   "name": "aibucket.io/ai-tools",
-   "submit_url": "https://aibucket.io/contact-us",
+   "domain": "reviewai.net",
+   "name": "reviewai.net",
+   "submit_url": "https://reviewai.net/submit/",
    "verdict": "not_accepted",
-   "authority": 36,
-   "free_submission": null,
+   "authority": 37,
+   "free_submission": true,
    "requires_badge_or_backlink": false,
-   "paid_prices_seen": [],
+   "paid_prices_seen": [
+    "$0",
+    "$29"
+   ],
    "login_required": null,
    "captcha": null,
    "submissions_tested": 1,
@@ -9487,7 +10668,28 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-21"
+  },
+  {
+   "domain": "aibucket.io",
+   "name": "aibucket.io/ai-tools",
+   "submit_url": "https://aibucket.io/contact-us",
+   "verdict": "not_accepted",
+   "authority": 36,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 2,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-17"
   },
   {
    "domain": "fundl.us",
@@ -9532,9 +10734,9 @@
    "last_checked": "2026-11-13"
   },
   {
-   "domain": "omotenashird.com",
-   "name": "omotenashird.com",
-   "submit_url": "https://omotenashird.com/",
+   "domain": "nocodedevs.com",
+   "name": "NoCodeDevs",
+   "submit_url": "https://nocodedevs.com/",
    "verdict": "not_accepted",
    "authority": 36,
    "free_submission": null,
@@ -9550,7 +10752,28 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-09"
+   "last_checked": "2026-12-17"
+  },
+  {
+   "domain": "omotenashird.com",
+   "name": "omotenashird.com",
+   "submit_url": "https://omotenashird.com/",
+   "verdict": "not_accepted",
+   "authority": 36,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 2,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-18"
   },
   {
    "domain": "refined.so",
@@ -9574,6 +10797,27 @@
    "last_checked": "2026-12-09"
   },
   {
+   "domain": "airadar.getinference.com",
+   "name": "AI tools for Marketing",
+   "submit_url": "https://airadar.getinference.com/",
+   "verdict": "not_accepted",
+   "authority": 35,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-18"
+  },
+  {
    "domain": "ezwebdirectory.com",
    "name": "EZWeb Directory",
    "submit_url": "https://ezwebdirectory.com/",
@@ -9584,7 +10828,7 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 3,
+   "submissions_tested": 4,
    "submissions_accepted": 0,
    "listings_verified": 0,
    "dofollow_seen": 0,
@@ -9592,7 +10836,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-09"
+   "last_checked": "2026-12-17"
   },
   {
    "domain": "mavtools.com",
@@ -9605,7 +10849,7 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": true,
-   "submissions_tested": 5,
+   "submissions_tested": 6,
    "submissions_accepted": 0,
    "listings_verified": 0,
    "dofollow_seen": 0,
@@ -9613,7 +10857,49 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-15"
+  },
+  {
+   "domain": "toolsforhumans.ai",
+   "name": "toolsforhumans.ai/tools-database",
+   "submit_url": "https://toolsforhumans.ai/",
+   "verdict": "not_accepted",
+   "authority": 35,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-17"
+  },
+  {
+   "domain": "mate.tools",
+   "name": "mate.tools",
+   "submit_url": "https://mate.tools/add-text-each-line",
+   "verdict": "not_accepted",
+   "authority": 34,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-18"
   },
   {
    "domain": "startupresources.io",
@@ -9697,7 +10983,70 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-05"
+   "last_checked": "2026-12-17"
+  },
+  {
+   "domain": "aitools.neilpatel.com",
+   "name": "aitools.neilpatel.com",
+   "submit_url": "https://aitools.neilpatel.com/",
+   "verdict": "not_accepted",
+   "authority": 33,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-17"
+  },
+  {
+   "domain": "canopydirectory.com",
+   "name": "CanopyDirectory",
+   "submit_url": "https://canopydirectory.com/",
+   "verdict": "not_accepted",
+   "authority": 33,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-18"
+  },
+  {
+   "domain": "gogetgpt.com",
+   "name": "gogetgpt.com/en/c/best-tools",
+   "submit_url": "https://gogetgpt.com/",
+   "verdict": "not_accepted",
+   "authority": 33,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-17"
   },
   {
    "domain": "servicelist.io",
@@ -9719,6 +11068,27 @@
    "days_to_listing_max": null,
    "link_network": false,
    "last_checked": "2026-12-05"
+  },
+  {
+   "domain": "uigoodies.com",
+   "name": "UI Goodies",
+   "submit_url": "https://uigoodies.com/",
+   "verdict": "not_accepted",
+   "authority": 33,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-18"
   },
   {
    "domain": "aigems.net",
@@ -9790,6 +11160,30 @@
    "last_checked": "2026-11-17"
   },
   {
+   "domain": "techpilot.ai",
+   "name": "techpilot.ai/tools",
+   "submit_url": "https://techpilot.ai/",
+   "verdict": "not_accepted",
+   "authority": 32,
+   "free_submission": true,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [
+    "$10",
+    "$19.90"
+   ],
+   "login_required": null,
+   "captcha": true,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-21"
+  },
+  {
    "domain": "toolbattles.com",
    "name": "Tool Battles",
    "submit_url": "https://toolbattles.com/",
@@ -9829,7 +11223,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-10-11"
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "aidude.info",
@@ -9842,7 +11236,7 @@
    "paid_prices_seen": [],
    "login_required": null,
    "captcha": null,
-   "submissions_tested": 6,
+   "submissions_tested": 8,
    "submissions_accepted": 0,
    "listings_verified": 0,
    "dofollow_seen": 0,
@@ -9850,7 +11244,7 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-15"
   },
   {
    "domain": "appslisto.com",
@@ -9874,6 +11268,27 @@
    "last_checked": "2026-11-23"
   },
   {
+   "domain": "discovertheai.com",
+   "name": "discovertheai.com",
+   "submit_url": "https://discovertheai.com/contact/",
+   "verdict": "not_accepted",
+   "authority": 31,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-17"
+  },
+  {
    "domain": "future-pedia.com",
    "name": "future-pedia.com",
    "submit_url": "https://future-pedia.com/submit-tool/",
@@ -9895,6 +11310,69 @@
    "last_checked": "2026-12-05"
   },
   {
+   "domain": "probedex.ai",
+   "name": "probedex.ai",
+   "submit_url": "https://probedex.ai/",
+   "verdict": "not_accepted",
+   "authority": 31,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-18"
+  },
+  {
+   "domain": "saassurf.com",
+   "name": "SaaS Surf",
+   "submit_url": "https://saassurf.com/submit-a-product",
+   "verdict": "not_accepted",
+   "authority": 31,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-17"
+  },
+  {
+   "domain": "techendo.com",
+   "name": "Techendo",
+   "submit_url": "https://techendo.com/post",
+   "verdict": "not_accepted",
+   "authority": 31,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": true,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-17"
+  },
+  {
    "domain": "ailistify.com",
    "name": "ailistify.com",
    "submit_url": "https://www.ailistify.com/login",
@@ -9914,6 +11392,27 @@
    "days_to_listing_max": null,
    "link_network": false,
    "last_checked": "2026-11-24"
+  },
+  {
+   "domain": "nextgentools.me",
+   "name": "nextgentools.me",
+   "submit_url": "https://nextgentools.me/submit-your-tool",
+   "verdict": "not_accepted",
+   "authority": 30,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-17"
   },
   {
    "domain": "aitoolboard.com",
@@ -9956,6 +11455,27 @@
    "days_to_listing_max": null,
    "link_network": false,
    "last_checked": "2026-10-11"
+  },
+  {
+   "domain": "aiatoolsrecap.com",
+   "name": "aiatoolsrecap.com",
+   "submit_url": "https://aiatoolsrecap.com/",
+   "verdict": "not_accepted",
+   "authority": null,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-17"
   },
   {
    "domain": "ainavbar.ai",
@@ -10103,6 +11623,27 @@
    "days_to_listing_max": null,
    "link_network": false,
    "last_checked": "2026-10-11"
+  },
+  {
+   "domain": "nextaitool.com",
+   "name": "nextaitool.com",
+   "submit_url": "https://nextaitool.com/",
+   "verdict": "not_accepted",
+   "authority": null,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-17"
   },
   {
    "domain": "producthubx.com",
@@ -10294,6 +11835,29 @@
    "last_checked": "2026-10-11"
   },
   {
+   "domain": "magicbox.tools",
+   "name": "magicbox.tools",
+   "submit_url": "https://magicbox.tools/",
+   "verdict": "down",
+   "authority": 63,
+   "free_submission": false,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [
+    "$15.9"
+   ],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-20"
+  },
+  {
    "domain": "easywithai.com",
    "name": "Easy with AI",
    "submit_url": "https://easywithai.com/submit-tool/",
@@ -10314,7 +11878,49 @@
    "listing_rate": null,
    "days_to_listing_max": null,
    "link_network": false,
-   "last_checked": "2026-11-20"
+   "last_checked": "2026-12-20"
+  },
+  {
+   "domain": "allgpts.co",
+   "name": "allgpts.co",
+   "submit_url": "https://allgpts.co/",
+   "verdict": "down",
+   "authority": 51,
+   "free_submission": null,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 3,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-20"
+  },
+  {
+   "domain": "toolspedia.io",
+   "name": "ToolsPedia",
+   "submit_url": "https://toolspedia.io/",
+   "verdict": "down",
+   "authority": 45,
+   "free_submission": false,
+   "requires_badge_or_backlink": false,
+   "paid_prices_seen": [],
+   "login_required": null,
+   "captcha": null,
+   "submissions_tested": 1,
+   "submissions_accepted": 0,
+   "listings_verified": 0,
+   "dofollow_seen": 0,
+   "nofollow_seen": 0,
+   "listing_rate": null,
+   "days_to_listing_max": null,
+   "link_network": false,
+   "last_checked": "2026-12-20"
   },
   {
    "domain": "twelve.tools",
