@@ -1,5 +1,104 @@
 # Changelog
 
+## 2026-12-28
+
+Changed:
+
+- `launchtory.com`: Free only if you add their badge / backlink → **Listed, dofollow link verified**
+- `aieducator.tools`: Submission accepted, listing not seen yet → **Listed, nofollow**
+- `listedstartups.com`: Listed, nofollow → **Listed (link type not checked yet)**
+- `reviewai.net`: Tried, couldn't get through → **Submission accepted, listing not seen yet**
+- `realtest.org`: Free only if you add their badge / backlink → **Submission accepted, listing not seen yet**
+- `alternativeto.net`: Tried, couldn't get through → **Submission accepted, listing not seen yet**
+- `indiepa.ge`: Tried, couldn't get through → **Paid only**
+- `appslisto.com`: Tried, couldn't get through → **Paid only**
+- `toolradar.com`: Submission accepted, listing not seen yet → **Accepted several times, never seen a listing**
+- `foundr.ai`: Submission accepted, listing not seen yet → **Accepted several times, never seen a listing**
+- `pitchwall.co`: Submission accepted, listing not seen yet → **Accepted several times, never seen a listing**
+- `aitoolsup.com`: Submission accepted, listing not seen yet → **Accepted several times, never seen a listing**
+- `bestaitools.com`: Submission accepted, listing not seen yet → **Accepted several times, never seen a listing**
+- `featuredtool.com`: Submission accepted, listing not seen yet → **Accepted several times, never seen a listing**
+- `dirs.cc`: Submission accepted, listing not seen yet → **Accepted several times, never seen a listing**
+- `a1.gallery`: Submission accepted, listing not seen yet → **Accepted several times, never seen a listing**
+- `library.phygital.plus`: Submission accepted, listing not seen yet → **Accepted several times, never seen a listing**
+- `mylink.org.cn`: Submission accepted, listing not seen yet → **Accepted several times, never seen a listing**
+- `toolnest.ai`: Submission accepted, listing not seen yet → **Accepted several times, never seen a listing**
+- `ainewshub.org`: Submission accepted, listing not seen yet → **Accepted several times, never seen a listing**
+- `navtools.ai`: Submission accepted, listing not seen yet → **Accepted several times, never seen a listing**
+
+Added:
+
+- `azn8.com`: Listed, dofollow link verified
+- `seodatapulse.com`: Listed, dofollow link verified
+- `junkstartups.com`: Listed, dofollow link verified
+- `superpublic.org`: Listed, dofollow link verified
+- `seolisting.io`: Listed, dofollow link verified
+- `launch.ignlab.net`: Listed, nofollow
+- `aitoolscapital.com`: Listed (link type not checked yet)
+- `theresanaiforthat.com`: Submission accepted, listing not seen yet
+- `launchfree.io`: Submission accepted, listing not seen yet
+- `startupalternatives.com`: Submission accepted, listing not seen yet
+- `linkwith.us`: Submission accepted, listing not seen yet
+- `aibookmarks.net`: Submission accepted, listing not seen yet
+- `webapps.directory`: Submission accepted, listing not seen yet
+- `findasaas.com`: Submission accepted, listing not seen yet
+- `powerfulwebsites.io`: Submission accepted, listing not seen yet
+- `fuun.fun`: Submission accepted, listing not seen yet
+- `content-and-marketing.com`: Submission accepted, listing not seen yet
+- `internetintro.com`: Submission accepted, listing not seen yet
+- `aimyflow.com`: Submission accepted, listing not seen yet
+- `forwardfuture.com`: Submission accepted, listing not seen yet
+- `aitoolseekers.com`: Submission accepted, listing not seen yet
+- `indieneed.com`: Submission accepted, listing not seen yet
+- `247webdirectory.com`: Submission accepted, listing not seen yet
+- `aitoolindex.io`: Submission accepted, listing not seen yet
+- `productcool.com`: Submission accepted, listing not seen yet
+- `listmyai.net`: Free only if you add their badge / backlink
+- `tooltrove.net`: Free only if you add their badge / backlink
+- `topdesignking.com`: Paid only
+- `marketertools.co`: Paid only
+- `saas1to10.com`: Paid only
+- `aipure.ai`: Tried, couldn't get through
+- `apsense.com`: Tried, couldn't get through
+- `aisharenet.com`: Tried, couldn't get through
+- `aig123.com`: Tried, couldn't get through
+- `curatetheinternet.com`: Tried, couldn't get through
+- `toolifai.com`: Tried, couldn't get through
+- `freeol.cc`: Tried, couldn't get through
+- `boilerplatehub.com`: Tried, couldn't get through
+- `b2bco.com`: Tried, couldn't get through
+- `growthhackers.com`: Tried, couldn't get through
+- `iai88.com`: Tried, couldn't get through
+- `trickyenough.com`: Tried, couldn't get through
+- `lbbai.com`: Tried, couldn't get through
+- `osalt.com`: Tried, couldn't get through
+- `cta.gallery`: Tried, couldn't get through
+- `maomu.com`: Tried, couldn't get through
+- `1payment.tools`: Tried, couldn't get through
+- `dacdh.top`: Tried, couldn't get through
+- `startuplister.com`: Tried, couldn't get through
+- `frameplate.co`: Tried, couldn't get through
+- `leapcell.io`: Tried, couldn't get through
+- `textify.ai`: Tried, couldn't get through
+- `exchangetraffic.net`: Tried, couldn't get through
+- `aitoolbox.fyi`: Tried, couldn't get through
+- `gramah.com.br`: Tried, couldn't get through
+- `saasaur.com`: Tried, couldn't get through
+- `sprout24.com`: Tried, couldn't get through
+- `aihubpro.cn`: Tried, couldn't get through
+- `liaiseplatform.com`: Tried, couldn't get through
+- `aitogrow.com`: Tried, couldn't get through
+- `aiji.vip`: Tried, couldn't get through
+- `aimojo.pro`: Tried, couldn't get through
+- `dailytech.ai`: Tried, couldn't get through
+- `aitoolsguide.com`: Tried, couldn't get through
+- `spaceleads.pro`: Tried, couldn't get through
+- `darkmodedesign.com`: Tried, couldn't get through
+- `mangoai.co`: Tried, couldn't get through
+- `launchspot.ai`: Tried, couldn't get through
+- `superali.top`: Tried, couldn't get through
+- `toolatlas.ai`: Tried, couldn't get through
+
 ## 2026-12-21
 
 Changed:
